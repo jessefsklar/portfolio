@@ -19,7 +19,7 @@
       </a>
       <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
       <nav class="nav-links" id="navLinks" aria-label="Primary">
-        <a href="#cad">CAD &amp; Hardware</a>
+        <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
@@ -77,14 +77,14 @@
       </div>
     </section>
 
-    <!-- CAD Showcase -->
-    <section class="section" id="cad">
+    <!-- Projects -->
+    <section class="section" id="projects">
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-kicker">CAD &amp; Mechanism Design</p>
-            <h2 class="section-title">FIRST Tech Challenge Hardware</h2>
-            <p class="section-sub">Onshape assemblies, kinematic motion studies, and 3D-printed mechanisms designed and iterated for FTC Team 17036 Robotech Anomaly.</p>
+            <p class="section-kicker">FIRST Tech Challenge &amp; CAD</p>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-sub">Click any project to open full-size CAD renders, kinematic motion loops, specifications, and design notes.</p>
           </div>
           <div class="filter-group" role="tablist" aria-label="Filter projects by season">
             <button type="button" class="filter-btn active" data-filter="all">All (3)</button>
@@ -93,229 +93,45 @@
           </div>
         </div>
 
-        <div class="projects-stack">
-          <!-- Project 1: DR4B -->
-          <article class="project-card" data-season="centerstage" data-project-id="dr4b">
-            <div class="project-header">
-              <h3 class="project-title">3D-Printed Double Reverse Four Bar (DR4B) &amp; Hang Hook</h3>
-              <p class="project-summary">Vertical lift and integrated endgame rigging hook designed in Onshape to replace string-driven linear slides, eliminating cable failures while keeping the center of mass inside the chassis footprint.</p>
-              <div class="onshape-links">
-                <a href="https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/dc2748323ef0efaec3986b7c" target="_blank" rel="noopener noreferrer" class="onshape-btn">Open DR4B in Onshape &nearr;</a>
-                <a href="https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9" target="_blank" rel="noopener noreferrer" class="onshape-btn secondary">Full Robot Assembly in Onshape &nearr;</a>
-              </div>
+        <div class="projects-grid">
+          <button type="button" class="project-tile" data-season="centerstage" data-project-open="dr4b">
+            <div class="tile-plate">
+              <img src="assets/dr4b_iso_top.jpg" alt="3D-Printed Double Reverse Four Bar isometric CAD assembly" />
+              <span class="tile-badge">Video + 6 views</span>
             </div>
+            <div class="tile-body">
+              <span class="tile-meta">FTC 17036 &middot; 2023–2024 Centerstage</span>
+              <h3 class="tile-title">3D-Printed Double Reverse Four Bar (DR4B) &amp; Hang Hook</h3>
+              <p class="tile-summary">Zero-string vertical lift and integrated endgame rigging hook engineered in Onshape to replace cable-driven slides.</p>
+              <span class="tile-cta">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </button>
 
-            <div class="project-media-band">
-              <div class="cad-stage-wrap">
-                <div class="cad-plate" id="stage-dr4b">
-                  <video src="assets/dr4b_motion.mp4" autoplay loop muted playsinline></video>
-                  <div class="cad-plate-bar">
-                    <span class="cad-plate-tag" id="tag-dr4b">Kinematic Loop</span>
-                    <div class="cad-plate-controls">
-                      <button type="button" class="plate-btn" data-toggle-video="dr4b">Pause</button>
-                      <button type="button" class="plate-btn" data-open-lightbox="dr4b">Inspect</button>
-                    </div>
-                  </div>
-                </div>
-                <p class="stage-caption" id="cap-dr4b">Full Double Reverse Four Bar lift cycle modeled in Onshape.</p>
-              </div>
-              <div class="view-rail">
-                <div class="view-rail-label">Select CAD View</div>
-                <div class="view-switcher" data-switcher="dr4b">
-                  <button type="button" class="view-tab active" data-index="0">Motion Loop</button>
-                  <button type="button" class="view-tab" data-index="1">Translucent Gears</button>
-                  <button type="button" class="view-tab" data-index="2">Side Ortho</button>
-                  <button type="button" class="view-tab" data-index="3">Isometric</button>
-                  <button type="button" class="view-tab" data-index="4">Extended Iso</button>
-                  <button type="button" class="view-tab" data-index="5">Front Ortho</button>
-                  <button type="button" class="view-tab" data-index="6">Built Hardware</button>
-                </div>
-              </div>
+          <button type="button" class="project-tile" data-season="centerstage" data-project-open="ee">
+            <div class="tile-plate">
+              <img src="assets/ee_stowed_iso.jpg" alt="3-Jointed Dual-Pixel End-Effector and active intake CAD assembly" />
+              <span class="tile-badge">5 views</span>
             </div>
+            <div class="tile-body">
+              <span class="tile-meta">FTC 17036 &middot; 2023–2024 Centerstage</span>
+              <h3 class="tile-title">3-Jointed Dual-Pixel End-Effector &amp; Active Intake</h3>
+              <p class="tile-summary">Two-stage servo arm, dual-pixel claw, and five-iteration hybrid intake with snap-in alignment guides.</p>
+              <span class="tile-cta">View project details <span aria-hidden="true">&rarr;</span></span>
+            </div>
+          </button>
 
-            <div class="project-details-band">
-              <div class="details-tabs" data-detail-tabs role="tablist" aria-label="Project details">
-                <button type="button" class="detail-tab active" data-detail-target="specs" role="tab" aria-selected="true">Key Specifications</button>
-                <button type="button" class="detail-tab" data-detail-target="notes" role="tab" aria-selected="false">Design Notes</button>
-              </div>
-              <div class="specs-pane active" data-detail-panel="specs">
-                <h4 class="pane-heading">Key Specifications</h4>
-                <table class="spec-table">
-                  <tbody>
-                    <tr>
-                      <th>Actuation</th>
-                      <td>2&times; 60 RPM goBILDA Yellow Jacket motors, 1:2 geared (30 RPM; &lt;1 rev full extension)</td>
-                    </tr>
-                    <tr>
-                      <th>Gearing</th>
-                      <td>3D-printed synchronized herringbone gear pairs</td>
-                    </tr>
-                    <tr>
-                      <th>Material</th>
-                      <td>Polymaker PLA Pro &middot; 4–5 walls, triangular infill, 100% infill on hang links</td>
-                    </tr>
-                    <tr>
-                      <th>Envelope</th>
-                      <td>Redesigned CAD to clear 14&Prime; stage door for autonomous cycles</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="notes-pane" data-detail-panel="notes">
-                <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
-                <ul class="notes-list">
-                  <li><strong>Failure &amp; structural iteration:</strong> Initial partial-infill print snapped during full-robot hang testing; reprinting load-bearing links at 100% infill survived months of match play without wear.</li>
-                  <li><strong>Material validation:</strong> Prototyped a CNC leg variant to compare stiffness, then confirmed through load testing that optimized 3D-printed PLA Pro met structural demands with faster turnaround.</li>
-                  <li><strong>Control integration:</strong> Paired motor encoders with software hard-stops and a gravity-compensating feedforward hold constant for steady high-backdrop scoring.</li>
-                </ul>
-              </div>
+          <button type="button" class="project-tile" data-season="powerplay" data-project-open="slides">
+            <div class="tile-plate">
+              <img src="assets/slides_front_iso.png" alt="Dual-Stage MiSUMi Linear Slides and herringbone cone claw CAD assembly" />
+              <span class="tile-badge">Video + 3 views</span>
             </div>
-          </article>
-
-          <!-- Project 2: End-Effector & Intake -->
-          <article class="project-card" data-season="centerstage" data-project-id="ee">
-            <div class="project-header">
-              <h3 class="project-title">3-Jointed Dual-Pixel End-Effector &amp; Active Intake</h3>
-              <p class="project-summary">Servo-actuated two-stage arm and dual-pixel claw paired with a five-iteration active intake and modular alignment tray that indexes game elements inside the robot for repeatable handoff.</p>
-              <div class="onshape-links">
-                <a href="https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9" target="_blank" rel="noopener noreferrer" class="onshape-btn">Inspect Full Robot in Onshape &nearr;</a>
-              </div>
+            <div class="tile-body">
+              <span class="tile-meta">FTC 17036 &middot; 2022–2023 Powerplay</span>
+              <h3 class="tile-title">Dual-Stage MiSUMi Linear Slides &amp; Herringbone Cone Claw</h3>
+              <p class="tile-summary">High-reach telescoping lift and synchronized 3D-printed herringbone-gear claw built for rapid cone stacking.</p>
+              <span class="tile-cta">View project details <span aria-hidden="true">&rarr;</span></span>
             </div>
-
-            <div class="project-media-band">
-              <div class="cad-stage-wrap">
-                <div class="cad-plate" id="stage-ee">
-                  <img src="assets/ee_stowed_iso.jpg" alt="End-effector and intake stowed isometric view" />
-                  <div class="cad-plate-bar">
-                    <span class="cad-plate-tag" id="tag-ee">Stowed Pickup Iso</span>
-                    <div class="cad-plate-controls">
-                      <button type="button" class="plate-btn" data-open-lightbox="ee">Inspect</button>
-                    </div>
-                  </div>
-                </div>
-                <p class="stage-caption" id="cap-ee">Stowed end-effector picking two hexagonal pixels from the modular intake tray.</p>
-              </div>
-              <div class="view-rail">
-                <div class="view-rail-label">Select CAD View</div>
-                <div class="view-switcher" data-switcher="ee">
-                  <button type="button" class="view-tab active" data-index="0">Stowed Pickup</button>
-                  <button type="button" class="view-tab" data-index="1">Deployed Scoring</button>
-                  <button type="button" class="view-tab" data-index="2">Side Ortho</button>
-                  <button type="button" class="view-tab" data-index="3">Top Layout</button>
-                  <button type="button" class="view-tab" data-index="4">Built Hardware</button>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-details-band">
-              <div class="details-tabs" data-detail-tabs role="tablist" aria-label="Project details">
-                <button type="button" class="detail-tab active" data-detail-target="specs" role="tab" aria-selected="true">Key Specifications</button>
-                <button type="button" class="detail-tab" data-detail-target="notes" role="tab" aria-selected="false">Design Notes</button>
-              </div>
-              <div class="specs-pane active" data-detail-panel="specs">
-                <h4 class="pane-heading">Key Specifications</h4>
-                <table class="spec-table">
-                  <tbody>
-                    <tr>
-                      <th>Payload</th>
-                      <td>Simultaneous 2-pixel capture, transfer, and backdrop deposit</td>
-                    </tr>
-                    <tr>
-                      <th>Servos</th>
-                      <td>2&times; Axon MAX servos with external analog position feedback</td>
-                    </tr>
-                    <tr>
-                      <th>Iterations</th>
-                      <td>5 intake revisions: Gecko wheels &rarr; Tubing &rarr; TPU Ninja Stars &rarr; Hybrid</td>
-                    </tr>
-                    <tr>
-                      <th>Modular DFM</th>
-                      <td>Swappable internal pixel steering guides inside reusable tray</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="notes-pane" data-detail-panel="notes">
-                <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
-                <ul class="notes-list">
-                  <li><strong>Iterative prototyping:</strong> Progressed from heavy goBILDA Gecko wheels through surgical tubing and TPU 3D-printed ninja stars before CADing a hybrid ramp-and-tubing intake that balanced speed with jam resistance.</li>
-                  <li><strong>Waste-reducing tray geometry:</strong> Separated pixel steering guides as snap-in inserts inside the main tray so alignment geometry could be tuned without reprinting the full housing.</li>
-                  <li><strong>Automated handoff:</strong> Arm transitions ran on a single-button finite state machine synchronized with an auto-retracting intake to eliminate floor drag during transit.</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3: Powerplay Linear Slides -->
-          <article class="project-card" data-season="powerplay" data-project-id="slides">
-            <div class="project-header">
-              <h3 class="project-title">Dual-Stage MiSUMi Linear Slides &amp; Herringbone Cone Claw</h3>
-              <p class="project-summary">High-reach vertical telescoping lift and synchronized 3D-printed herringbone-gear claw engineered for fast cone stacking on high junctions during the 2022–2023 Powerplay season.</p>
-            </div>
-
-            <div class="project-media-band">
-              <div class="cad-stage-wrap">
-                <div class="cad-plate" id="stage-slides">
-                  <video src="assets/slides_motion.mp4" autoplay loop muted playsinline></video>
-                  <div class="cad-plate-bar">
-                    <span class="cad-plate-tag" id="tag-slides">Telescoping Loop</span>
-                    <div class="cad-plate-controls">
-                      <button type="button" class="plate-btn" data-toggle-video="slides">Pause</button>
-                      <button type="button" class="plate-btn" data-open-lightbox="slides">Inspect</button>
-                    </div>
-                  </div>
-                </div>
-                <p class="stage-caption" id="cap-slides">Full extension and retraction cycle of the dual-stage MiSUMi linear slides.</p>
-              </div>
-              <div class="view-rail">
-                <div class="view-rail-label">Select CAD View</div>
-                <div class="view-switcher" data-switcher="slides">
-                  <button type="button" class="view-tab active" data-index="0">Motion Loop</button>
-                  <button type="button" class="view-tab" data-index="1">Front Iso</button>
-                  <button type="button" class="view-tab" data-index="2">Side Ortho</button>
-                  <button type="button" class="view-tab" data-index="3">Rear Spool Drive</button>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-details-band">
-              <div class="details-tabs" data-detail-tabs role="tablist" aria-label="Project details">
-                <button type="button" class="detail-tab active" data-detail-target="specs" role="tab" aria-selected="true">Key Specifications</button>
-                <button type="button" class="detail-tab" data-detail-target="notes" role="tab" aria-selected="false">Design Notes</button>
-              </div>
-              <div class="specs-pane active" data-detail-panel="specs">
-                <h4 class="pane-heading">Key Specifications</h4>
-                <table class="spec-table">
-                  <tbody>
-                    <tr>
-                      <th>Slides</th>
-                      <td>Dual multi-stage MiSUMi aluminum slides with custom 3D-printed caps</td>
-                    </tr>
-                    <tr>
-                      <th>Winch Drive</th>
-                      <td>Dual base-mounted motors driving synchronized spool drums</td>
-                    </tr>
-                    <tr>
-                      <th>Claw</th>
-                      <td>3D-printed herringbone-gear claw for rigid cone gripping</td>
-                    </tr>
-                    <tr>
-                      <th>Outcome</th>
-                      <td>NJ Southern League Event Champion &middot; State Finalist Alliance</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="notes-pane" data-detail-panel="notes">
-                <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
-                <ul class="notes-list">
-                  <li><strong>High-speed vertical reach:</strong> Balanced dual-motor spool torque with low-friction MiSUMi extrusions and custom printed pulley blocks to cycle cones quickly in autonomous and teleop.</li>
-                  <li><strong>Cross-season engineering insight:</strong> Field maintenance on string-tensioned slides exposed cable wear and re-stringing downtime—directly motivating the zero-string DR4B architecture the following season.</li>
-                  <li><strong>Season recognition:</strong> Powered 17036 to NJ Southern League Tournament Event Champion, Control Award Winner, and NJ State Championship Turnpike Division Finalist Alliance.</li>
-                </ul>
-              </div>
-            </div>
-          </article>
+          </button>
         </div>
 
         <!-- Supporting Hardware & Manufacturing Notes -->
@@ -512,19 +328,54 @@
     </section>
   </main>
 
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
-    <div class="lightbox-inner">
-      <div class="lightbox-head">
-        <span id="lightboxTitle">CAD Inspection</span>
-        <button type="button" class="plate-btn" id="lightboxClose">Close (Esc)</button>
+  <!-- Expanded Project Modal -->
+  <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="project-modal-card">
+      <div class="modal-topbar">
+        <div class="modal-topbar-meta">
+          <span class="modal-season" id="modalSeason"></span>
+          <span class="modal-counter" id="modalCounter"></span>
+        </div>
+        <div class="modal-topbar-actions">
+          <button type="button" class="modal-nav-btn" id="modalPrevProject">&larr; Prev Project</button>
+          <button type="button" class="modal-nav-btn" id="modalNextProject">Next Project &rarr;</button>
+          <button type="button" class="modal-close-btn" id="modalClose">Close (Esc)</button>
+        </div>
       </div>
-      <div class="lightbox-stage" id="lightboxStage"></div>
-      <div class="lightbox-foot">
-        <span class="lightbox-caption" id="lightboxCaption"></span>
-        <div style="display:flex;gap:8px;">
-          <button type="button" class="btn btn-secondary" id="lightboxPrev" style="padding:6px 12px;font-size:0.8rem;">Prev</button>
-          <button type="button" class="btn btn-secondary" id="lightboxNext" style="padding:6px 12px;font-size:0.8rem;">Next</button>
+
+      <div class="modal-scroll">
+        <div class="modal-head">
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-summary" id="modalSummary"></p>
+          <div class="onshape-links" id="modalLinks"></div>
+        </div>
+
+        <div class="modal-viewer">
+          <div class="modal-stage" id="modalStage">
+            <div class="cad-plate-bar">
+              <span class="cad-plate-tag" id="modalTag"></span>
+              <div class="cad-plate-controls">
+                <button type="button" class="plate-btn" id="modalToggleVideo">Pause</button>
+                <button type="button" class="plate-btn" id="modalPrevView">&lsaquo; Prev View</button>
+                <button type="button" class="plate-btn" id="modalNextView">Next View &rsaquo;</button>
+              </div>
+            </div>
+          </div>
+          <p class="modal-caption" id="modalCaption"></p>
+          <div class="modal-view-tabs" id="modalViewTabs"></div>
+        </div>
+
+        <div class="modal-details-grid">
+          <div class="modal-panel">
+            <h3 class="modal-panel-heading">Key Specifications</h3>
+            <table class="spec-table">
+              <tbody id="modalSpecs"></tbody>
+            </table>
+          </div>
+          <div class="modal-panel">
+            <h3 class="modal-panel-heading">Design &amp; Iteration Notes</h3>
+            <ul class="notes-list" id="modalNotes"></ul>
+          </div>
         </div>
       </div>
     </div>
