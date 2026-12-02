@@ -5,20 +5,20 @@
       season: "centerstage",
       seasonLabel: "FTC 17036 · 2023–2024 CENTERSTAGE",
       title: "3D-Printed Double Reverse Four Bar (DR4B) & Hang Hook",
-      summary: "Replaced failure-prone string slides with a 3D-printed DR4B and integrated hang hook. Geared 1:2 on dual 60 RPM motors; cleared the 14\" stage door and survived full-robot hang loads after iterating to 100% infill.",
+      summary: "Replaced failure-prone string slides with a 3D-printed DR4B and integrated hang hook using a 2:1 gear reduction on dual 60 RPM motors; cleared the 14\" stage door and held full-robot hang loads after iterating to 100% infill.",
       links: [
         { label: "Open DR4B in Onshape ↗", url: "https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/dc2748323ef0efaec3986b7c", secondary: false },
         { label: "Full Robot Assembly in Onshape ↗", url: "https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9", secondary: true }
       ],
       specs: [
-        ["Actuation", "2× 60 RPM goBILDA Yellow Jacket motors, 1:2 geared (30 RPM; <1 rev full extension)"],
+        ["Actuation", "2× 60 RPM goBILDA Yellow Jacket motors, 2:1 gear reduction (30 RPM output; <1 rev full extension)"],
         ["Gearing", "3D-printed synchronized herringbone gear pairs"],
         ["Material", "Polymaker PLA Pro · 4–5 walls, triangular infill, 100% infill on hang links"],
         ["Envelope", "Redesigned CAD to clear 14″ stage door for autonomous cycles"]
       ],
       notes: [
-        ["Failure & structural iteration:", "Initial partial-infill print snapped during full-robot hang testing; reprinting load-bearing links at 100% infill survived months of match play without wear."],
-        ["Material validation:", "Prototyped a CNC leg variant to compare stiffness, then confirmed through load testing that optimized 3D-printed PLA Pro met structural demands with faster turnaround."],
+        ["Failure & structural iteration:", "Initial partial-infill print fractured during full-robot hang testing; reprinting load-bearing links at 100% infill sustained months of match play without structural failure or loss of alignment."],
+        ["Material validation:", "Prototyped a CNC-machined leg variant to compare stiffness, then confirmed through load testing that optimized 3D-printed PLA Pro met structural demands with faster turnaround."],
         ["Control integration:", "Paired motor encoders with software hard-stops and a gravity-compensating feedforward hold constant for steady high-backdrop scoring."]
       ],
       media: [
@@ -35,45 +35,45 @@
       id: "ee",
       season: "centerstage",
       seasonLabel: "FTC 17036 · 2023–2024 CENTERSTAGE",
-      title: "3-Jointed Dual-Pixel End-Effector & Active Intake",
-      summary: "Two-stage Axon MAX servo arm and dual-pixel claw fed by a 5-revision intake. Swappable snap-in tray guides cut print waste during alignment tuning.",
+      title: "3-DOF Dual-Piece End-Effector & Active Intake",
+      summary: "Built a two-stage Axon MAX servo arm and dual-piece claw for hexagonal game pieces (pixels), fed by a 5-revision intake with swappable snap-in tray guides to limit reprinting during alignment tuning.",
       links: [
         { label: "Inspect Full Robot in Onshape ↗", url: "https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9", secondary: false }
       ],
       specs: [
-        ["Payload", "Simultaneous 2-pixel capture, transfer, and backdrop deposit"],
+        ["Payload", "Simultaneous capture, transfer, and backdrop deposit of two hexagonal game pieces (pixels)"],
         ["Servos", "2× Axon MAX servos with external analog position feedback"],
-        ["Iterations", "5 intake revisions: Gecko wheels → Tubing → TPU Ninja Stars → Hybrid"],
-        ["Modular DFM", "Swappable internal pixel steering guides inside reusable tray"]
+        ["Iterations", "5 intake revisions: Compliant elastomer wheels → Tubing → Star-profile TPU paddles → Hybrid"],
+        ["Modular DfAM", "Swappable internal steering guides inside reusable intake housing"]
       ],
       notes: [
-        ["Iterative prototyping:", "Progressed from heavy goBILDA Gecko wheels through surgical tubing and TPU 3D-printed ninja stars before CADing a hybrid ramp-and-tubing intake that balanced speed with jam resistance."],
-        ["Waste-reducing tray geometry:", "Separated pixel steering guides as snap-in inserts inside the main tray so alignment geometry could be tuned without reprinting the full housing."],
+        ["Iterative prototyping:", "Progressed from heavy compliant elastomer wheels through surgical tubing and custom star-profile TPU paddles before designing a hybrid ramp-and-tubing intake that balanced cycle speed with jam resistance."],
+        ["Waste-reducing tray geometry:", "Separated internal steering guides as snap-in inserts inside the main tray so alignment geometry could be tuned without reprinting the full housing."],
         ["Automated handoff:", "Arm transitions ran on a single-button finite state machine synchronized with an auto-retracting intake to eliminate floor drag during transit."]
       ],
       media: [
-        { type: "image", label: "Stowed Pickup", src: "assets/ee_stowed_iso.jpg", tag: "STOWED PICKUP ISO", caption: "Stowed end-effector picking two hexagonal pixels from the modular intake tray." },
-        { type: "image", label: "Deployed Scoring", src: "assets/ee_deployed_iso.png", tag: "DEPLOYED SCORING", caption: "Two-stage servo arm deployed out of the robot holding two pixels for backdrop placement." },
+        { type: "image", label: "Stowed Pickup", src: "assets/ee_stowed_iso.jpg", tag: "STOWED PICKUP ISO", caption: "Stowed end-effector picking two hexagonal game pieces from the modular intake tray." },
+        { type: "image", label: "Deployed Scoring", src: "assets/ee_deployed_iso.png", tag: "DEPLOYED SCORING", caption: "Two-stage servo arm deployed out of the robot holding two hexagonal game pieces for backdrop placement." },
         { type: "image", label: "Side Ortho", src: "assets/ee_side_ortho.png", tag: "SIDE ORTHO", caption: "Side orthographic profile showing intake ramp geometry and extended wrist angle." },
-        { type: "image", label: "Top Layout", src: "assets/ee_top_ortho.png", tag: "TOP LAYOUT", caption: "Top orthographic view detailing dual-servo arm layout, Yellow Jacket motor, and pixel tray nesting." },
-        { type: "image", label: "Built Hardware", photo: true, src: "assets/robot_ee_built.jpg", tag: "BUILT HARDWARE", caption: "Physical 3-jointed 3D-printed end-effector holding two pixels positioned at the CENTERSTAGE backdrop." }
+        { type: "image", label: "Top Layout", src: "assets/ee_top_ortho.png", tag: "TOP LAYOUT", caption: "Top orthographic view detailing dual-servo arm layout, Yellow Jacket motor, and intake tray nesting." },
+        { type: "image", label: "Built Hardware", photo: true, src: "assets/robot_ee_built.jpg", tag: "BUILT HARDWARE", caption: "Physical 3-DOF 3D-printed end-effector holding two hexagonal game pieces at the CENTERSTAGE backdrop." }
       ]
     },
     {
       id: "slides",
       season: "powerplay",
       seasonLabel: "FTC 17036 · 2022–2023 POWERPLAY",
-      title: "Dual-Stage MiSUMi Linear Slides & Herringbone Cone Claw",
-      summary: "Dual-stage MiSUMi linear slides with custom printed pulley blocks and a synchronized herringbone-gear claw. Cable maintenance on this lift directly motivated the zero-string DR4B the next season.",
+      title: "Dual-Rail Multi-Stage Linear Slides & Herringbone Cone Claw",
+      summary: "Dual-rail multi-stage MiSUMi linear slides with custom printed pulley blocks and a synchronized herringbone-gear claw. Cable maintenance on this lift directly motivated the zero-string DR4B the next season.",
       links: [],
       specs: [
-        ["Slides", "Dual multi-stage MiSUMi aluminum slides with custom 3D-printed caps"],
+        ["Slides", "Dual-rail multi-stage MiSUMi aluminum slides with custom 3D-printed caps"],
         ["Winch Drive", "Dual base-mounted motors driving synchronized spool drums"],
         ["Claw", "3D-printed herringbone-gear claw for rigid cone gripping"],
         ["Outcome", "NJ Southern League Event Champion · State Finalist Alliance"]
       ],
       notes: [
-        ["High-speed vertical reach:", "Balanced dual-motor spool torque with low-friction MiSUMi extrusions and custom printed pulley blocks to cycle cones quickly in autonomous and teleop."],
+        ["High-speed vertical reach:", "Balanced dual-motor spool torque with low-friction MiSUMi extrusions and custom printed pulley blocks to cycle cones quickly across autonomous and driver-controlled (teleop) periods."],
         ["Cross-season engineering insight:", "Field maintenance on string-tensioned slides exposed cable wear and re-stringing downtime—directly motivating the zero-string DR4B architecture the following season."],
         ["Season recognition:", "Ran through the 2022–23 season as 17036 won NJ Southern League Event Champion, Control Award, and NJ State Turnpike Division Finalist Alliance."]
       ],
