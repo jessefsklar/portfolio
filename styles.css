@@ -437,29 +437,15 @@ button {
 
 .tile-badge {
   position: absolute;
-  top: 10px;
-  right: 10px;
-  font-size: 0.68rem;
+  top: 12px;
+  right: 14px;
+  font-size: 0.7rem;
   font-weight: 500;
-  color: #0f172a;
-  background: rgba(238, 242, 246, 0.94);
-  border: 1px solid var(--cad-border);
-  padding: 3px 8px;
-  border-radius: var(--radius);
-}
-
-.plate-caption-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 7px 14px;
-  background: #e3e9f0;
-  border-top: 1px solid var(--cad-border);
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
   color: #334155;
+  background: transparent;
+  border: none;
+  padding: 0;
+  border-radius: 0;
 }
 
 .tile-body {
@@ -472,14 +458,6 @@ button {
 .project-featured .tile-body {
   padding: 24px 28px;
   justify-content: center;
-}
-
-.tile-meta {
-  font-size: 0.71rem;
-  font-weight: 500;
-  color: var(--accent-text);
-  letter-spacing: 0.04em;
-  margin-bottom: 8px;
 }
 
 .tile-title {
