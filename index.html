@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jesse Sklar — Mechanical Engineering Technology &amp; CAD Portfolio</title>
+  <meta name="description" content="Mechanical Engineering Technology student at Purdue University. Robotics hardware, Onshape CAD assemblies, 3D printing, and rapid prototyping." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Jesse Sklar</span>
+        <span class="brand-tag">MET '29 &middot; PURDUE</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#cad">CAD &amp; Hardware</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/Jesse_Sklar_Resume.pdf" download="Jesse_Sklar_Resume.pdf" class="nav-resume-btn">Resume PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Purdue University &middot; BS Mechanical Engineering Technology &middot; 4.0 GPA</p>
+          <h1>Jesse Sklar</h1>
+          <p class="hero-lead">Mechanical Engineering Technology student focused on robotics hardware, CAD assemblies, 3D printing, and rapid prototyping.</p>
+          <p class="hero-bio">Spent five years on FIRST Tech Challenge Team 17036 (Robotech Anomaly), including two seasons as Co-Captain leading CAD, mechanical build, and team operations to #1 in New Jersey. Also managed a three-camera broadcast and podcast studio for the Israeli Citizen Spokespersons' Office in Tel Aviv.</p>
+          <div class="target-bar">Target: Summer 2027 Robotics Hardware &amp; Mechanical Engineering Internships</div>
+          <div class="hero-actions">
+            <a href="assets/Jesse_Sklar_Resume.pdf" download="Jesse_Sklar_Resume.pdf" class="btn btn-primary">Download Resume (PDF)</a>
+            <a href="https://www.linkedin.com/in/jessefsklar/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+            <button type="button" class="btn btn-secondary" data-copy-email="jsklar609@gmail.com">Copy Email</button>
+          </div>
+        </div>
+        <figure class="portrait-frame">
+          <img src="assets/jesse_headshot.jpg" alt="Jesse Sklar headshot" />
+          <figcaption class="portrait-caption">
+            <span>West Lafayette, IN &middot; Cherry Hill, NJ</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- About Snapshot Strip -->
+    <section class="metrics-strip" aria-label="Profile Highlights">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-cell">
+            <div class="metric-value">Purdue MET '29</div>
+            <div class="metric-label">BS Mechanical Engineering Technology &middot; 4.0 GPA</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">5 Years FTC</div>
+            <div class="metric-label">Team 17036 Co-Captain (2 yrs) &middot; #1 Ranked in NJ (2024)</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">3 Years Teaching</div>
+            <div class="metric-label">Robotics Instructor &middot; CAD, design &amp; troubleshooting</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-value">Studio Manager</div>
+            <div class="metric-label">Israeli Citizen Spokespersons' Office &middot; Tel Aviv (2025)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAD Showcase -->
+    <section class="section" id="cad">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">01 / CAD &amp; Mechanism Design</p>
+            <h2 class="section-title">FIRST Tech Challenge Hardware</h2>
+            <p class="section-sub">Onshape assemblies, kinematic motion studies, and 3D-printed mechanisms designed and iterated for FTC Team 17036 Robotech Anomaly.</p>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter projects by season">
+            <button type="button" class="filter-btn active" data-filter="all">All (3)</button>
+            <button type="button" class="filter-btn" data-filter="centerstage">2023–24 Centerstage</button>
+            <button type="button" class="filter-btn" data-filter="powerplay">2022–23 Powerplay</button>
+          </div>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 1: DR4B -->
+          <article class="project-card" data-season="centerstage" data-project-id="dr4b">
+            <div class="project-header">
+              <div class="project-meta-row">
+                <div class="project-id-group">
+                  <span class="project-num">ASM-01</span>
+                  <span class="project-season">FTC 17036 &middot; 2023–2024 CENTERSTAGE</span>
+                </div>
+                <span class="project-role">Role: Co-Captain &middot; Lead CAD &amp; Mechanical</span>
+              </div>
+              <h3 class="project-title">3D-Printed Double Reverse Four Bar (DR4B) &amp; Hang Hook</h3>
+              <p class="project-summary">Vertical lift and integrated endgame rigging hook designed in Onshape to replace string-driven linear slides, eliminating cable failures while keeping the center of mass inside the chassis footprint.</p>
+              <div class="onshape-links">
+                <a href="https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/dc2748323ef0efaec3986b7c" target="_blank" rel="noopener noreferrer" class="onshape-btn">Open DR4B in Onshape &nearr;</a>
+                <a href="https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9" target="_blank" rel="noopener noreferrer" class="onshape-btn secondary">Full Robot Assembly in Onshape &nearr;</a>
+              </div>
+            </div>
+
+            <div class="project-media-band">
+              <div class="cad-stage-wrap">
+                <div class="cad-plate" id="stage-dr4b">
+                  <video src="assets/dr4b_motion.mp4" autoplay loop muted playsinline></video>
+                  <div class="cad-plate-bar">
+                    <span class="cad-plate-tag" id="tag-dr4b">SIM // KINEMATIC LOOP</span>
+                    <div class="cad-plate-controls">
+                      <button type="button" class="plate-btn" data-toggle-video="dr4b">Pause</button>
+                      <button type="button" class="plate-btn" data-open-lightbox="dr4b">Inspect</button>
+                    </div>
+                  </div>
+                </div>
+                <p class="stage-caption" id="cap-dr4b">Full Double Reverse Four Bar lift cycle modeled in Onshape.</p>
+              </div>
+              <div class="view-rail">
+                <div class="view-rail-label">Select CAD View</div>
+                <div class="view-switcher" data-switcher="dr4b">
+                  <button type="button" class="view-tab active" data-index="0">01 &middot; Motion Loop</button>
+                  <button type="button" class="view-tab" data-index="1">02 &middot; Translucent Gears</button>
+                  <button type="button" class="view-tab" data-index="2">03 &middot; Side Ortho</button>
+                  <button type="button" class="view-tab" data-index="3">04 &middot; Isometric</button>
+                  <button type="button" class="view-tab" data-index="4">05 &middot; Extended Iso</button>
+                  <button type="button" class="view-tab" data-index="5">06 &middot; Front Ortho</button>
+                  <button type="button" class="view-tab" data-index="6">07 &middot; Built Hardware</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details-band">
+              <div class="specs-pane">
+                <h4 class="pane-heading">Key Specifications</h4>
+                <table class="spec-table">
+                  <tbody>
+                    <tr>
+                      <th>Actuation</th>
+                      <td>2&times; 60 RPM goBILDA Yellow Jacket motors, 1:2 geared (30 RPM; &lt;1 rev full extension)</td>
+                    </tr>
+                    <tr>
+                      <th>Gearing</th>
+                      <td>3D-printed synchronized herringbone gear pairs</td>
+                    </tr>
+                    <tr>
+                      <th>Material</th>
+                      <td>Polymaker PLA Pro &middot; 4–5 walls, triangular infill, 100% infill on hang links</td>
+                    </tr>
+                    <tr>
+                      <th>Envelope</th>
+                      <td>Redesigned CAD to clear 14&Prime; stage door for autonomous cycles</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="notes-pane">
+                <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
+                <ul class="notes-list">
+                  <li><strong>Failure &amp; structural iteration:</strong> Initial partial-infill print snapped during full-robot hang testing; reprinting load-bearing links at 100% infill survived months of match play without wear.</li>
+                  <li><strong>Material validation:</strong> Prototyped a CNC leg variant to compare stiffness, then confirmed through load testing that optimized 3D-printed PLA Pro met structural demands with faster turnaround.</li>
+                  <li><strong>Control integration:</strong> Paired motor encoders with software hard-stops and a gravity-compensating feedforward hold constant for steady high-backdrop scoring.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: End-Effector & Intake -->
+          <article class="project-card" data-season="centerstage" data-project-id="ee">
+            <div class="project-header">
+              <div class="project-meta-row">
+                <div class="project-id-group">
+                  <span class="project-num">ASM-02</span>
+                  <span class="project-season">FTC 17036 &middot; 2023–2024 CENTERSTAGE</span>
+                </div>
+                <span class="project-role">Role: Co-Captain &middot; Intake &amp; Assembly CAD</span>
+              </div>
+              <h3 class="project-title">3-Jointed Dual-Pixel End-Effector &amp; Active Intake</h3>
+              <p class="project-summary">Servo-actuated two-stage arm and dual-pixel claw paired with a five-iteration active intake and modular alignment tray that indexes game elements inside the robot for repeatable handoff.</p>
+              <div class="onshape-links">
+                <a href="https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9" target="_blank" rel="noopener noreferrer" class="onshape-btn">Inspect Full Robot in Onshape &nearr;</a>
+              </div>
+            </div>
+
+            <div class="project-media-band">
+              <div class="cad-stage-wrap">
+                <div class="cad-plate" id="stage-ee">
+                  <img src="assets/ee_stowed_iso.jpg" alt="End-effector and intake stowed isometric view" />
+                  <div class="cad-plate-bar">
+                    <span class="cad-plate-tag" id="tag-ee">FIG 01 // STOWED PICKUP ISO</span>
+                    <div class="cad-plate-controls">
+                      <button type="button" class="plate-btn" data-open-lightbox="ee">Inspect</button>
+                    </div>
+                  </div>
+                </div>
+                <p class="stage-caption" id="cap-ee">Stowed end-effector picking two hexagonal pixels from the modular intake tray.</p>
+              </div>
+              <div class="view-rail">
+                <div class="view-rail-label">Select CAD View</div>
+                <div class="view-switcher" data-switcher="ee">
+                  <button type="button" class="view-tab active" data-index="0">01 &middot; Stowed Pickup</button>
+                  <button type="button" class="view-tab" data-index="1">02 &middot; Deployed Scoring</button>
+                  <button type="button" class="view-tab" data-index="2">03 &middot; Side Ortho</button>
+                  <button type="button" class="view-tab" data-index="3">04 &middot; Top Layout</button>
+                  <button type="button" class="view-tab" data-index="4">05 &middot; Built Hardware</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details-band">
+              <div class="specs-pane">
+                <h4 class="pane-heading">Key Specifications</h4>
+                <table class="spec-table">
+                  <tbody>
+                    <tr>
+                      <th>Payload</th>
+                      <td>Simultaneous 2-pixel capture, transfer, and backdrop deposit</td>
+                    </tr>
+                    <tr>
+                      <th>Servos</th>
+                      <td>2&times; Axon MAX servos with external analog position feedback</td>
+                    </tr>
+                    <tr>
+                      <th>Iterations</th>
+                      <td>5 intake revisions: Gecko wheels &rarr; Tubing &rarr; TPU Ninja Stars &rarr; Hybrid</td>
+                    </tr>
+                    <tr>
+                      <th>Modular DFM</th>
+                      <td>Swappable internal pixel steering guides inside reusable tray</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="notes-pane">
+                <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
+                <ul class="notes-list">
+                  <li><strong>Iterative prototyping:</strong> Progressed from heavy goBILDA Gecko wheels through surgical tubing and TPU 3D-printed ninja stars before CADing a hybrid ramp-and-tubing intake that balanced speed with jam resistance.</li>
+                  <li><strong>Waste-reducing tray geometry:</strong> Separated pixel steering guides as snap-in inserts inside the main tray so alignment geometry could be tuned without reprinting the full housing.</li>
+                  <li><strong>Automated handoff:</strong> Arm transitions ran on a single-button finite state machine synchronized with an auto-retracting intake to eliminate floor drag during transit.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Powerplay Linear Slides -->
+          <article class="project-card" data-season="powerplay" data-project-id="slides">
+            <div class="project-header">
+              <div class="project-meta-row">
+                <div class="project-id-group">
+                  <span class="project-num">ASM-03</span>
+                  <span class="project-season">FTC 17036 &middot; 2022–2023 POWERPLAY</span>
+                </div>
+                <span class="project-role">Role: Co-Captain &middot; Mechanical &amp; CAD</span>
+              </div>
+              <h3 class="project-title">Dual-Stage MiSUMi Linear Slides &amp; Herringbone Cone Claw</h3>
+              <p class="project-summary">High-reach vertical telescoping lift and synchronized 3D-printed herringbone-gear claw engineered for fast cone stacking on high junctions during the 2022–2023 Powerplay season.</p>
+            </div>
+
+            <div class="project-media-band">
+              <div class="cad-stage-wrap">
+                <div class="cad-plate" id="stage-slides">
+                  <video src="assets/slides_motion.mp4" autoplay loop muted playsinline></video>
+                  <div class="cad-plate-bar">
+                    <span class="cad-plate-tag" id="tag-slides">SIM // TELESCOPING LOOP</span>
+                    <div class="cad-plate-controls">
+                      <button type="button" class="plate-btn" data-toggle-video="slides">Pause</button>
+                      <button type="button" class="plate-btn" data-open-lightbox="slides">Inspect</button>
+                    </div>
+                  </div>
+                </div>
+                <p class="stage-caption" id="cap-slides">Full extension and retraction cycle of the dual-stage MiSUMi linear slides.</p>
+              </div>
+              <div class="view-rail">
+                <div class="view-rail-label">Select CAD View</div>
+                <div class="view-switcher" data-switcher="slides">
+                  <button type="button" class="view-tab active" data-index="0">01 &middot; Motion Loop</button>
+                  <button type="button" class="view-tab" data-index="1">02 &middot; Front Iso</button>
+                  <button type="button" class="view-tab" data-index="2">03 &middot; Side Ortho</button>
+                  <button type="button" class="view-tab" data-index="3">04 &middot; Rear Spool Drive</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details-band">
+              <div class="specs-pane">
+                <h4 class="pane-heading">Key Specifications</h4>
+                <table class="spec-table">
+                  <tbody>
+                    <tr>
+                      <th>Slides</th>
+                      <td>Dual multi-stage MiSUMi aluminum slides with custom 3D-printed caps</td>
+                    </tr>
+                    <tr>
+                      <th>Winch Drive</th>
+                      <td>Dual base-mounted motors driving synchronized spool drums</td>
+                    </tr>
+                    <tr>
+                      <th>Claw</th>
+                      <td>3D-printed herringbone-gear claw for rigid cone gripping</td>
+                    </tr>
+                    <tr>
+                      <th>Outcome</th>
+                      <td>NJ Southern League Event Champion &middot; State Finalist Alliance</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="notes-pane">
+                <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
+                <ul class="notes-list">
+                  <li><strong>High-speed vertical reach:</strong> Balanced dual-motor spool torque with low-friction MiSUMi extrusions and custom printed pulley blocks to cycle cones quickly in autonomous and teleop.</li>
+                  <li><strong>Cross-season engineering insight:</strong> Field maintenance on string-tensioned slides exposed cable wear and re-stringing downtime—directly motivating the zero-string DR4B architecture the following season.</li>
+                  <li><strong>Season recognition:</strong> Powered 17036 to NJ Southern League Tournament Event Champion, Control Award Winner, and NJ State Championship Turnpike Division Finalist Alliance.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Supporting Hardware & Manufacturing Notes -->
+        <div class="subsystems-grid">
+          <div class="subsystem-mini">
+            <h3>3D-Printed Side Panels &amp; ESD Mitigation</h3>
+            <p>Eliminated match-ending static reboots by enclosing exposed aluminum chassis edges with custom 3D-printed shields, elevating panel ground clearance, and standardizing pre-match charge balancing.</p>
+          </div>
+          <div class="subsystem-mini">
+            <h3>3D-Printed Dead-Wheel Odometry Pods</h3>
+            <p>Integrated three spring-loaded unpowered encoder pods (two parallel, one perpendicular) beneath the chassis to decouple field localization from high-speed mecanum wheel slip.</p>
+          </div>
+          <div class="subsystem-mini">
+            <h3>DFM &amp; Structural 3D Printing</h3>
+            <p>Tuned wall counts (4–5 perimeters), triangular infill geometry, and post-print quality checks modeled after a tour of Vermes Machine Shop to keep custom PLA Pro parts reliable under match loads.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">02 / Background &amp; Resume</p>
+            <h2 class="section-title">Experience, Leadership &amp; Education</h2>
+          </div>
+          <a href="assets/Jesse_Sklar_Resume.pdf" download="Jesse_Sklar_Resume.pdf" class="btn btn-secondary">Download Full Resume PDF</a>
+        </div>
+
+        <div class="exp-grid">
+          <div class="timeline">
+            <article class="exp-card featured">
+              <div class="exp-head">
+                <h3 class="exp-role">Studio Manager</h3>
+                <span class="exp-date">Jan 2025 – May 2025</span>
+              </div>
+              <p class="exp-org">Israeli Citizen Spokespersons' Office (New Israeli Discourse) &middot; Tel Aviv, Israel</p>
+              <ul class="exp-bullets">
+                <li>Managed a three-camera production studio, operating 6K Blackmagic cameras, teleprompters, lighting rigs, and studio audio equipment.</li>
+                <li>Produced, edited, and published podcast episodes, clips, and short-form video across multiple distribution platforms.</li>
+                <li>Configured and rapidly reconfigured studio sets for multi-camera shoots, podcast recordings, greenscreen productions, and photoshoots.</li>
+              </ul>
+            </article>
+
+            <article class="exp-card featured">
+              <div class="exp-head">
+                <h3 class="exp-role">Team Captain &amp; Lead Mechanical / CAD</h3>
+                <span class="exp-date">Aug 2022 – Jun 2024 (5 yrs on team)</span>
+              </div>
+              <p class="exp-org">FIRST Tech Challenge Team 17036 — Robotech Anomaly &middot; Marlton, NJ</p>
+              <ul class="exp-bullets">
+                <li>Led mechanical design, Onshape CAD, 3D printing, and team business operations, guiding 17036 to #1 in New Jersey for five consecutive months (2024).</li>
+                <li>Designed primary robot mechanisms including the 3D-printed DR4B lift, 14&Prime; stage-door envelope redesign, and hybrid intake system.</li>
+                <li>Trained younger members in CAD and mechanical assembly, led FTCNJ rookie workshops, and contributed to 1,000+ community outreach reach.</li>
+              </ul>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-head">
+                <h3 class="exp-role">Robotics Teacher</h3>
+                <span class="exp-date">Sep 2021 – Jun 2024</span>
+              </div>
+              <p class="exp-org">New Jersey Robotech Educational Services Inc. &middot; Marlton, NJ</p>
+              <ul class="exp-bullets">
+                <li>Taught students CAD modeling, programming fundamentals, and robotics strategy grounded in physics principles.</li>
+                <li>Coached students through structured brainstorming, mechanical troubleshooting, and iterative prototyping.</li>
+              </ul>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-head">
+                <h3 class="exp-role">Senior Counselor</h3>
+                <span class="exp-date">Summers 2024, 2025, 2026</span>
+              </div>
+              <p class="exp-org">Camp Ramah in the Poconos &middot; Lakewood, PA</p>
+              <ul class="exp-bullets">
+                <li>Supervised health and safety of 26 campers aged 9–13 and collaborated with 25 staff to run programming for 150+ campers.</li>
+                <li>Completed multi-summer professional and leadership development coursework alongside week-long staff training.</li>
+              </ul>
+            </article>
+          </div>
+
+          <aside class="sidebar-stack">
+            <div class="side-card">
+              <h3>Education</h3>
+              <div class="edu-item">
+                <div class="edu-school">Purdue University</div>
+                <div class="edu-deg">BS in Mechanical Engineering Technology</div>
+                <div class="edu-meta">Expected Graduation 2029 &middot; 4.0 GPA</div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-school">Young Judea Gap Year Program</div>
+                <div class="edu-deg">Leadership Institute, Jewish Agency (Jerusalem)</div>
+                <div class="edu-meta">Sep 2024 – May 2025</div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-school">Cherry Hill High School East</div>
+                <div class="edu-deg">High School Diploma</div>
+                <div class="edu-meta">Class of 2024 &middot; 3.96 GPA</div>
+              </div>
+            </div>
+
+            <div class="side-card">
+              <h3>Selected FTC 17036 Awards</h3>
+              <ul class="awards-list">
+                <li><span>#1 Ranked Team in NJ (5 consecutive months)</span><span class="award-year">2024</span></li>
+                <li><span>NJ State Championship Turnpike Finalist Alliance</span><span class="award-year">2023</span></li>
+                <li><span>NJ State Championship 2nd Place Control Award</span><span class="award-year">2023</span></li>
+                <li><span>Southern League Tournament Event Champion</span><span class="award-year">2023</span></li>
+                <li><span>Deep South League #1 Ranked &amp; Control Award</span><span class="award-year">2022</span></li>
+              </ul>
+            </div>
+
+            <div class="side-card">
+              <h3>Leadership</h3>
+              <ul class="awards-list">
+                <li><span>BBYO Regional Treasurer</span><span class="award-year">2023–24</span></li>
+                <li><span>FIRST Inspires Robotics Team Captain</span><span class="award-year">2022–24</span></li>
+                <li><span>Camp Ramah HS Leadership Internship</span><span class="award-year">2021–22</span></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">03 / Capabilities</p>
+            <h2 class="section-title">Technical Skills &amp; Tools</h2>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-col">
+            <h3>CAD &amp; PLM</h3>
+            <div class="tag-list">
+              <span class="skill-tag">Onshape</span>
+              <span class="skill-tag">Autodesk Suite</span>
+              <span class="skill-tag">Siemens NX</span>
+              <span class="skill-tag">Teamcenter (PLM)</span>
+              <span class="skill-tag subtle">SolidWorks (Beginner)</span>
+            </div>
+          </div>
+          <div class="skill-col">
+            <h3>Hardware &amp; Fabrication</h3>
+            <div class="tag-list">
+              <span class="skill-tag">FDM 3D Printing (PLA Pro / TPU)</span>
+              <span class="skill-tag">Rapid Prototyping</span>
+              <span class="skill-tag">DFM &amp; Infill Optimization</span>
+              <span class="skill-tag">Mechanism Design (DR4B / Slides)</span>
+              <span class="skill-tag">Herringbone Gearing</span>
+              <span class="skill-tag">Studio A/V Systems</span>
+            </div>
+          </div>
+          <div class="skill-col">
+            <h3>Programming &amp; Software</h3>
+            <div class="tag-list">
+              <span class="skill-tag">Java (Proficient)</span>
+              <span class="skill-tag subtle">C (Beginner)</span>
+              <span class="skill-tag subtle">Python (Beginner)</span>
+              <span class="skill-tag subtle">JavaScript (Beginner)</span>
+              <span class="skill-tag subtle">HTML (Beginner)</span>
+              <span class="skill-tag">Microsoft &amp; Google Suite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2>Summer 2027 Internship Inquiries</h2>
+            <p>Mechanical Engineering Technology student seeking robotics hardware, CAD, prototyping, or mechanical engineering roles. Based in West Lafayette, IN &amp; Cherry Hill, NJ.</p>
+          </div>
+          <div class="hero-actions">
+            <a href="mailto:jsklar609@gmail.com" class="btn btn-primary">jsklar609@gmail.com</a>
+            <button type="button" class="btn btn-secondary" data-copy-email="jsklar609@gmail.com">Copy Email</button>
+            <a href="https://www.linkedin.com/in/jessefsklar/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          </div>
+        </div>
+        <div class="footer-meta">
+          <span>Jesse Sklar &middot; BS Mechanical Engineering Technology, Purdue University</span>
+          <span>Static HTML/CSS/JS &middot; Ready for Cloudflare Pages</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-inner">
+      <div class="lightbox-head">
+        <span id="lightboxTitle">CAD Inspection</span>
+        <button type="button" class="plate-btn" id="lightboxClose">Close (Esc)</button>
+      </div>
+      <div class="lightbox-stage" id="lightboxStage"></div>
+      <div class="lightbox-foot">
+        <span class="lightbox-caption" id="lightboxCaption"></span>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn btn-secondary" id="lightboxPrev" style="padding:6px 12px;font-size:0.8rem;">Prev</button>
+          <button type="button" class="btn btn-secondary" id="lightboxNext" style="padding:6px 12px;font-size:0.8rem;">Next</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
