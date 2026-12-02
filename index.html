@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jesse Sklar — Mechanical Engineering Technology &amp; CAD Portfolio</title>
-  <meta name="description" content="Mechanical Engineering Technology student at Purdue University. Robotics hardware, Onshape CAD assemblies, 3D printing, and rapid prototyping." />
+  <meta name="description" content="Purdue Mechanical Engineering Technology ('29, 4.0 GPA). Robotics hardware, Onshape CAD assemblies, Siemens NX, and FDM prototyping." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -30,10 +30,15 @@
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
-        <div>
+        <div class="hero-copy">
           <h1>Jesse<br />Sklar</h1>
-          <p class="hero-lead">Mechanical Engineering Technology student at Purdue University (graduating May 2029), working from CAD through 3D printing and hands-on manufacturing.</p>
-          <p class="hero-status">Looking for Summer 2027 internships in robotics, CAD, or mechanical engineering.</p>
+          <p class="hero-lead">Purdue Mechanical Engineering Technology ('29, 4.0 GPA). I design mechanisms in Onshape and Siemens NX, iterate them on FDM printers, and test them until they survive competition loads.</p>
+          <p class="hero-status">Looking for Summer 2027 internships in mechanical engineering, CAD, and robotics hardware.</p>
+          <div class="hero-actions">
+            <a href="assets/Jesse_Sklar_Resume.pdf" download="Jesse_Sklar_Resume.pdf" class="btn btn-primary">Resume PDF</a>
+            <a href="https://www.linkedin.com/in/jessefsklar/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn &nearr;</a>
+            <button type="button" class="btn btn-secondary" data-copy-email="jsklar609@gmail.com">Copy Email</button>
+          </div>
         </div>
         <figure class="portrait-frame">
           <img src="assets/jesse_headshot.jpg" alt="Jesse Sklar headshot" />
@@ -41,25 +46,25 @@
       </div>
     </section>
 
-    <!-- About Snapshot Strip -->
+    <!-- Snapshot Stats Strip -->
     <section class="metrics-strip" aria-label="Profile Highlights">
       <div class="container">
         <div class="metrics-grid">
           <div class="metric-cell">
             <div class="metric-value">Purdue MET '29</div>
-            <div class="metric-label">BS Mechanical Engineering Technology &middot; 4.0 GPA</div>
+            <div class="metric-label mono">BS Mechanical Engineering Technology &middot; 4.0 GPA</div>
           </div>
           <div class="metric-cell">
             <div class="metric-value">5 Years FIRST<sup>&reg;</sup> Robotics</div>
-            <div class="metric-label">Team 17036 Captain (2 yrs) &middot; #1 Ranked in NJ (2024)</div>
+            <div class="metric-label mono">Team 17036 Captain (2 yrs) &middot; #1 Ranked in NJ (2024)</div>
           </div>
           <div class="metric-cell">
             <div class="metric-value">3 Years Teaching</div>
-            <div class="metric-label">Robotics Instructor &middot; CAD, design &amp; troubleshooting</div>
+            <div class="metric-label mono">Robotics Instructor &middot; CAD, design &amp; troubleshooting</div>
           </div>
           <div class="metric-cell">
-            <div class="metric-value">Studio Manager</div>
-            <div class="metric-label">Israeli Citizen Spokespersons' Office &middot; Tel Aviv (2025)</div>
+            <div class="metric-value">CAD &amp; Prototyping</div>
+            <div class="metric-label mono">Onshape &middot; Siemens NX &middot; SolidWorks &middot; FDM DFM</div>
           </div>
         </div>
       </div>
@@ -70,69 +75,116 @@
       <div class="container">
         <div class="section-header">
           <div>
+            <div class="section-index mono">01 // PROJECTS</div>
             <h2 class="section-title">Projects</h2>
-            <p class="section-sub">Click any project to inspect CAD views, specs, and design notes.</p>
+            <p class="section-sub">Click any mechanism to open CAD views, kinematic motion loops, specifications, and design notes.</p>
           </div>
         </div>
 
         <div class="projects-group-head">
-          <h3 class="projects-group-title">FIRST Tech Challenge Robot Mechanisms</h3>
+          <h3 class="projects-group-title mono">FIRST Tech Challenge Robot Mechanisms</h3>
         </div>
 
-        <div class="projects-grid">
-          <button type="button" class="project-tile" data-season="centerstage" data-project-open="dr4b">
-            <div class="tile-plate">
+        <!-- Featured Project 1: Horizontal Split -->
+        <article class="project-tile project-featured" data-project-open="dr4b">
+          <div class="tile-media-col">
+            <div class="tile-plate" role="button" tabindex="0" aria-label="Inspect 3D-Printed Double Reverse Four Bar project">
               <img src="assets/dr4b_iso_top.jpg" alt="3D-Printed Double Reverse Four Bar isometric CAD assembly" />
-              <span class="tile-badge">Video + 6 views</span>
+              <span class="tile-badge mono">VIDEO + 6 VIEWS</span>
             </div>
-            <div class="tile-body">
-              <span class="tile-meta">FTC 17036 &middot; 2023–2024 Centerstage</span>
-              <h3 class="tile-title">3D-Printed Double Reverse Four Bar (DR4B) &amp; Hang Hook</h3>
-              <p class="tile-summary">Zero-string vertical lift and integrated endgame rigging hook engineered in Onshape to replace cable-driven slides.</p>
-              <span class="tile-cta">View project details <span aria-hidden="true">&rarr;</span></span>
+            <div class="plate-caption-bar mono">
+              <span>ISOMETRIC ASSEMBLY</span>
+              <span>FTC 17036 &middot; 2023–2024 CENTERSTAGE</span>
             </div>
-          </button>
+          </div>
+          <div class="tile-body">
+            <span class="tile-meta mono">FTC 17036 &middot; 2023–2024 CENTERSTAGE</span>
+            <h3 class="tile-title">3D-Printed Double Reverse Four Bar (DR4B) &amp; Hang Hook</h3>
+            <p class="tile-summary">Replaced failure-prone string slides with a 3D-printed DR4B and integrated hang hook. Geared 1:2 on dual 60 RPM motors; cleared the 14&Prime; stage door and survived full-robot hang loads after iterating to 100% infill.</p>
+            <div class="spec-pills mono">
+              <span class="spec-pill">1:2 Dual 60 RPM</span>
+              <span class="spec-pill">Herringbone Gears</span>
+              <span class="spec-pill">100% Infill PLA Pro</span>
+            </div>
+            <div class="tile-actions">
+              <button type="button" class="tile-cta-btn" data-project-open="dr4b">View CAD &amp; Notes <span aria-hidden="true">&rarr;</span></button>
+              <a href="https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/dc2748323ef0efaec3986b7c" target="_blank" rel="noopener noreferrer" class="tile-ext-link mono">Onshape &nearr;</a>
+            </div>
+          </div>
+        </article>
 
-          <button type="button" class="project-tile" data-season="centerstage" data-project-open="ee">
-            <div class="tile-plate">
-              <img src="assets/ee_stowed_iso.jpg" alt="3-Jointed Dual-Pixel End-Effector and active intake CAD assembly" />
-              <span class="tile-badge">5 views</span>
+        <!-- Secondary Projects 2 & 3: 2-Column Grid -->
+        <div class="projects-grid-two">
+          <article class="project-tile" data-project-open="ee">
+            <div class="tile-media-col">
+              <div class="tile-plate" role="button" tabindex="0" aria-label="Inspect 3-Jointed Dual-Pixel End-Effector project">
+                <img src="assets/ee_stowed_iso.jpg" alt="3-Jointed Dual-Pixel End-Effector and active intake CAD assembly" />
+                <span class="tile-badge mono">5 VIEWS</span>
+              </div>
+              <div class="plate-caption-bar mono">
+                <span>STOWED PICKUP ISO</span>
+                <span>2023–2024 CENTERSTAGE</span>
+              </div>
             </div>
             <div class="tile-body">
-              <span class="tile-meta">FTC 17036 &middot; 2023–2024 Centerstage</span>
+              <span class="tile-meta mono">FTC 17036 &middot; 2023–2024 CENTERSTAGE</span>
               <h3 class="tile-title">3-Jointed Dual-Pixel End-Effector &amp; Active Intake</h3>
-              <p class="tile-summary">Two-stage servo arm, dual-pixel claw, and five-iteration hybrid intake with snap-in alignment guides.</p>
-              <span class="tile-cta">View project details <span aria-hidden="true">&rarr;</span></span>
+              <p class="tile-summary">Two-stage Axon MAX servo arm and dual-pixel claw fed by a 5-revision intake. Swappable snap-in tray guides cut print waste during alignment tuning.</p>
+              <div class="spec-pills mono">
+                <span class="spec-pill">2&times; Axon MAX</span>
+                <span class="spec-pill">5 Intake Revisions</span>
+                <span class="spec-pill">Snap-In Guides</span>
+              </div>
+              <div class="tile-actions">
+                <button type="button" class="tile-cta-btn" data-project-open="ee">View CAD &amp; Notes <span aria-hidden="true">&rarr;</span></button>
+                <a href="https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9" target="_blank" rel="noopener noreferrer" class="tile-ext-link mono">Onshape &nearr;</a>
+              </div>
             </div>
-          </button>
+          </article>
 
-          <button type="button" class="project-tile" data-season="powerplay" data-project-open="slides">
-            <div class="tile-plate">
-              <img src="assets/slides_front_iso.png" alt="Dual-Stage MiSUMi Linear Slides and herringbone cone claw CAD assembly" />
-              <span class="tile-badge">Video + 3 views</span>
+          <article class="project-tile" data-project-open="slides">
+            <div class="tile-media-col">
+              <div class="tile-plate" role="button" tabindex="0" aria-label="Inspect Dual-Stage MiSUMi Linear Slides project">
+                <img src="assets/slides_front_iso.png" alt="Dual-Stage MiSUMi Linear Slides and herringbone cone claw CAD assembly" />
+                <span class="tile-badge mono">VIDEO + 3 VIEWS</span>
+              </div>
+              <div class="plate-caption-bar mono">
+                <span>FRONT ISOMETRIC</span>
+                <span>2022–2023 POWERPLAY</span>
+              </div>
             </div>
             <div class="tile-body">
-              <span class="tile-meta">FTC 17036 &middot; 2022–2023 Powerplay</span>
+              <span class="tile-meta mono">FTC 17036 &middot; 2022–2023 POWERPLAY</span>
               <h3 class="tile-title">Dual-Stage MiSUMi Linear Slides &amp; Herringbone Cone Claw</h3>
-              <p class="tile-summary">High-reach telescoping lift and synchronized 3D-printed herringbone-gear claw built for rapid cone stacking.</p>
-              <span class="tile-cta">View project details <span aria-hidden="true">&rarr;</span></span>
+              <p class="tile-summary">Dual-stage MiSUMi linear slides with custom printed pulley blocks and a synchronized herringbone-gear claw. Cable maintenance on this lift directly motivated the zero-string DR4B the next season.</p>
+              <div class="spec-pills mono">
+                <span class="spec-pill">Dual MiSUMi Slides</span>
+                <span class="spec-pill">Base Spool Winch</span>
+                <span class="spec-pill">Herringbone Claw</span>
+              </div>
+              <div class="tile-actions">
+                <button type="button" class="tile-cta-btn" data-project-open="slides">View CAD &amp; Notes <span aria-hidden="true">&rarr;</span></button>
+              </div>
             </div>
-          </button>
+          </article>
         </div>
 
-        <!-- Supporting Hardware & Manufacturing Notes -->
-        <div class="subsystems-grid">
-          <div class="subsystem-mini">
-            <h3>Side Panels &amp; ESD Shields</h3>
-            <p>Custom 3D-printed chassis shields and ground-clearance guards that eliminated static reboots during matches.</p>
-          </div>
-          <div class="subsystem-mini">
-            <h3>Dead-Wheel Odometry Pods</h3>
-            <p>Three spring-loaded unpowered encoder pods mounted under the chassis for accurate field localization.</p>
-          </div>
-          <div class="subsystem-mini">
-            <h3>Structural 3D Printing &amp; DFM</h3>
-            <p>Tuned wall counts, triangular infill, and print tolerances for repeatable PLA Pro parts under load.</p>
+        <!-- Additional Subsystems Strip (Non-Interactive Summary Notes) -->
+        <div class="subsystems-section">
+          <div class="subsystems-label mono">ADDITIONAL SUBSYSTEMS &amp; FABRICATION</div>
+          <div class="subsystems-strip">
+            <div class="subsystem-note">
+              <h4>Side Panels &amp; ESD Shields</h4>
+              <p>Custom 3D-printed chassis shields and ground-clearance guards that eliminated static reboots during matches.</p>
+            </div>
+            <div class="subsystem-note">
+              <h4>Dead-Wheel Odometry Pods</h4>
+              <p>Three spring-loaded unpowered encoder pods mounted under the chassis for accurate field localization.</p>
+            </div>
+            <div class="subsystem-note">
+              <h4>Structural 3D Printing &amp; DFM</h4>
+              <p>Tuned wall counts, triangular infill, and print tolerances for repeatable PLA Pro parts under load.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -143,6 +195,7 @@
       <div class="container">
         <div class="section-header">
           <div>
+            <div class="section-index mono">02 // EXPERIENCE &amp; EDUCATION</div>
             <h2 class="section-title">Experience &amp; Education</h2>
           </div>
           <a href="assets/Jesse_Sklar_Resume.pdf" download="Jesse_Sklar_Resume.pdf" class="btn btn-secondary">Download Resume PDF</a>
@@ -150,80 +203,80 @@
 
         <div class="exp-grid">
           <div class="timeline">
-            <article class="exp-card featured">
-              <div class="exp-head">
-                <h3 class="exp-role">Studio Manager</h3>
-                <span class="exp-date">Jan 2025 – May 2025</span>
-              </div>
-              <p class="exp-org">Israeli Citizen Spokespersons' Office (New Israeli Discourse) &middot; Tel Aviv, Israel</p>
-              <p class="exp-summary">Managed a three-camera 6K Blackmagic video studio, sets, lighting, and audio while producing and publishing podcast episodes and short-form video.</p>
-            </article>
+            <div class="exp-subgroup">
+              <div class="exp-subgroup-label mono">ENGINEERING &amp; TECHNICAL</div>
+              <article class="exp-card">
+                <div class="exp-head">
+                  <h3 class="exp-role">Team Captain &amp; Lead Mechanical / CAD</h3>
+                  <span class="exp-date mono">Aug 2022 – Jun 2024 &middot; 5 yrs on team</span>
+                </div>
+                <p class="exp-org">FIRST Tech Challenge Team 17036 — Robotech Anomaly &middot; Marlton, NJ</p>
+                <p class="exp-summary">Led mechanical design, Onshape CAD, 3D printing, and team operations, reaching #1 in New Jersey for five consecutive months while mentoring newer members.</p>
+              </article>
 
-            <article class="exp-card featured">
-              <div class="exp-head">
-                <h3 class="exp-role">Team Captain &amp; Lead Mechanical / CAD</h3>
-                <span class="exp-date">Aug 2022 – Jun 2024 (5 yrs on team)</span>
-              </div>
-              <p class="exp-org">FIRST Tech Challenge Team 17036 — Robotech Anomaly &middot; Marlton, NJ</p>
-              <p class="exp-summary">Led mechanical design, Onshape CAD, 3D printing, and team operations, reaching #1 in New Jersey for five consecutive months while mentoring newer members.</p>
-            </article>
+              <article class="exp-card">
+                <div class="exp-head">
+                  <h3 class="exp-role">Robotics Teacher</h3>
+                  <span class="exp-date mono">Sep 2021 – Jun 2024</span>
+                </div>
+                <p class="exp-org">New Jersey Robotech Educational Services Inc. &middot; Marlton, NJ</p>
+                <p class="exp-summary">Taught CAD modeling, programming fundamentals, and mechanical troubleshooting to robotics students.</p>
+              </article>
+            </div>
 
-            <article class="exp-card">
-              <div class="exp-head">
-                <h3 class="exp-role">Robotics Teacher</h3>
-                <span class="exp-date">Sep 2021 – Jun 2024</span>
-              </div>
-              <p class="exp-org">New Jersey Robotech Educational Services Inc. &middot; Marlton, NJ</p>
-              <p class="exp-summary">Taught CAD modeling, programming fundamentals, and mechanical troubleshooting to robotics students.</p>
-            </article>
+            <div class="exp-subgroup">
+              <div class="exp-subgroup-label mono">LEADERSHIP &amp; OPERATIONS</div>
+              <article class="exp-card compact">
+                <div class="exp-head">
+                  <h3 class="exp-role">Studio Manager</h3>
+                  <span class="exp-date mono">Jan 2025 – May 2025</span>
+                </div>
+                <p class="exp-org">Israeli Citizen Spokespersons' Office (New Israeli Discourse) &middot; Tel Aviv, Israel</p>
+                <p class="exp-summary">Managed a three-camera 6K Blackmagic video studio, sets, lighting, and audio while producing and publishing podcast episodes and short-form video.</p>
+              </article>
 
-            <article class="exp-card">
-              <div class="exp-head">
-                <h3 class="exp-role">Senior Counselor</h3>
-                <span class="exp-date">Summers 2024, 2025, 2026</span>
-              </div>
-              <p class="exp-org">Camp Ramah in the Poconos &middot; Lakewood, PA</p>
-              <p class="exp-summary">Supervised camper safety and collaborated with staff to plan and lead programming for 150+ campers.</p>
-            </article>
+              <article class="exp-card compact">
+                <div class="exp-head">
+                  <h3 class="exp-role">Senior Counselor</h3>
+                  <span class="exp-date mono">Summers 2024, 2025, 2026</span>
+                </div>
+                <p class="exp-org">Camp Ramah in the Poconos &middot; Lakewood, PA</p>
+                <p class="exp-summary">Supervised camper safety and collaborated with staff to plan and lead programming for 150+ campers.</p>
+              </article>
+            </div>
           </div>
 
           <aside class="sidebar-stack">
             <div class="side-card">
-              <h3>Education</h3>
+              <h3 class="mono">Education</h3>
               <div class="edu-item">
                 <div class="edu-school">Purdue University</div>
                 <div class="edu-deg">BS in Mechanical Engineering Technology</div>
-                <div class="edu-meta">Expected Graduation 2029 &middot; 4.0 GPA &middot; Clubs: Purdue ASME</div>
+                <div class="edu-meta mono">Expected Graduation May 2029 &middot; 4.0 GPA &middot; Clubs: Purdue ASME</div>
               </div>
               <div class="edu-item">
                 <div class="edu-school">Young Judea Gap Year Program</div>
                 <div class="edu-deg">Leadership Institute, Jewish Agency (Jerusalem)</div>
-                <div class="edu-meta">Sep 2024 – May 2025</div>
-              </div>
-              <div class="edu-item">
-                <div class="edu-school">Cherry Hill High School East</div>
-                <div class="edu-deg">High School Diploma</div>
-                <div class="edu-meta">Class of 2024 &middot; 3.96 GPA</div>
+                <div class="edu-meta mono">Sep 2024 – May 2025</div>
               </div>
             </div>
 
             <div class="side-card">
-              <h3>Selected FTC 17036 Awards</h3>
+              <h3 class="mono">Selected FTC 17036 Awards</h3>
               <ul class="awards-list">
-                <li><span>#1 Ranked Team in NJ (5 consecutive months)</span><span class="award-year">2024</span></li>
-                <li><span>NJ State Championship Turnpike Finalist Alliance</span><span class="award-year">2023</span></li>
-                <li><span>NJ State Championship 2nd Place Control Award</span><span class="award-year">2023</span></li>
-                <li><span>Southern League Tournament Event Champion</span><span class="award-year">2023</span></li>
-                <li><span>Deep South League #1 Ranked &amp; Control Award</span><span class="award-year">2022</span></li>
+                <li><span>#1 Ranked Team in NJ (5 consecutive months)</span><span class="award-year mono">2024</span></li>
+                <li><span>NJ State Championship Turnpike Finalist Alliance</span><span class="award-year mono">2023</span></li>
+                <li><span>NJ State Championship 2nd Place Control Award</span><span class="award-year mono">2023</span></li>
+                <li><span>Southern League Tournament Event Champion</span><span class="award-year mono">2023</span></li>
+                <li><span>Deep South League #1 Ranked &amp; Control Award</span><span class="award-year mono">2022</span></li>
               </ul>
             </div>
 
             <div class="side-card">
-              <h3>Leadership</h3>
+              <h3 class="mono">Leadership</h3>
               <ul class="awards-list">
-                <li><span>BBYO Regional Treasurer</span><span class="award-year">2023–24</span></li>
-                <li><span>FIRST Inspires Robotics Team Captain</span><span class="award-year">2022–24</span></li>
-                <li><span>Camp Ramah HS Leadership Internship</span><span class="award-year">2021–22</span></li>
+                <li><span>BBYO Regional Treasurer</span><span class="award-year mono">2023–24</span></li>
+                <li><span>FIRST Inspires Robotics Team Captain</span><span class="award-year mono">2022–24</span></li>
               </ul>
             </div>
           </aside>
@@ -236,41 +289,38 @@
       <div class="container">
         <div class="section-header">
           <div>
+            <div class="section-index mono">03 // TECHNICAL SKILLS</div>
             <h2 class="section-title">Skills</h2>
           </div>
         </div>
         <div class="skills-grid">
           <div class="skill-col">
-            <h3>CAD &amp; PLM</h3>
+            <h3 class="mono">CAD &amp; PLM</h3>
             <div class="tag-list">
-              <span class="skill-tag">Onshape</span>
-              <span class="skill-tag">Autodesk Suite</span>
-              <span class="skill-tag">Siemens NX</span>
-              <span class="skill-tag">Teamcenter</span>
-              <span class="skill-tag">SolidWorks</span>
+              <div class="skill-item"><span>Onshape</span><span class="skill-note mono">Primary</span></div>
+              <div class="skill-item"><span>Siemens NX</span></div>
+              <div class="skill-item"><span>SolidWorks</span></div>
+              <div class="skill-item"><span>Autodesk Suite</span></div>
+              <div class="skill-item"><span>Teamcenter</span></div>
             </div>
           </div>
           <div class="skill-col">
-            <h3>Hardware &amp; Fabrication</h3>
+            <h3 class="mono">Fabrication &amp; Mechanisms</h3>
             <div class="tag-list">
-              <span class="skill-tag">FDM 3D Printing</span>
-              <span class="skill-tag">Rapid Prototyping</span>
-              <span class="skill-tag">DFM &amp; Infill Tuning</span>
-              <span class="skill-tag">Mechanism Design</span>
-              <span class="skill-tag">Herringbone Gearing</span>
-              <span class="skill-tag">Studio A/V</span>
+              <div class="skill-item"><span>FDM 3D Printing</span></div>
+              <div class="skill-item"><span>DFM &amp; Infill Tuning</span></div>
+              <div class="skill-item"><span>Rapid Prototyping</span></div>
+              <div class="skill-item"><span>Mechanism Design</span></div>
+              <div class="skill-item"><span>Herringbone Gearing</span></div>
             </div>
           </div>
           <div class="skill-col">
-            <h3>Programming &amp; Software</h3>
+            <h3 class="mono">Software &amp; Controls</h3>
             <div class="tag-list">
-              <span class="skill-tag">Java</span>
-              <span class="skill-tag">C</span>
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">HTML</span>
-              <span class="skill-tag">Microsoft &amp; Google Suite</span>
-              <span class="skill-tag">Canva</span>
+              <div class="skill-item"><span>Java</span><span class="skill-note mono">FTC</span></div>
+              <div class="skill-item"><span>Python</span></div>
+              <div class="skill-item"><span>C</span></div>
+              <div class="skill-item"><span>JavaScript / HTML</span></div>
             </div>
           </div>
         </div>
@@ -282,16 +332,17 @@
       <div class="container">
         <div class="contact-box">
           <div>
+            <div class="section-index mono">04 // CONTACT</div>
             <h2>Summer 2027 Internship Inquiries</h2>
-            <p>Seeking Summer 2027 internships in robotics hardware, CAD, or mechanical engineering.</p>
+            <p>Open to Summer 2027 mechanical engineering, CAD, and robotics hardware roles. Best reached by email.</p>
           </div>
           <div class="hero-actions">
             <a href="mailto:jsklar609@gmail.com" class="btn btn-primary">jsklar609@gmail.com</a>
             <button type="button" class="btn btn-secondary" data-copy-email="jsklar609@gmail.com">Copy Email</button>
-            <a href="https://www.linkedin.com/in/jessefsklar/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/jessefsklar/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn &nearr;</a>
           </div>
         </div>
-        <div class="footer-meta">
+        <div class="footer-meta mono">
           <a href="mailto:jsklar609@gmail.com">jsklar609@gmail.com</a>
           <span>&copy; 2026 Jesse Sklar</span>
         </div>
@@ -304,13 +355,13 @@
     <div class="project-modal-card">
       <div class="modal-topbar">
         <div class="modal-topbar-meta">
-          <span class="modal-season" id="modalSeason"></span>
-          <span class="modal-counter" id="modalCounter"></span>
+          <span class="modal-season mono" id="modalSeason"></span>
+          <span class="modal-counter mono" id="modalCounter"></span>
         </div>
         <div class="modal-topbar-actions">
-          <button type="button" class="modal-nav-btn" id="modalPrevProject">&larr; Prev Project</button>
-          <button type="button" class="modal-nav-btn" id="modalNextProject">Next Project &rarr;</button>
-          <button type="button" class="modal-close-btn" id="modalClose">Close (Esc)</button>
+          <button type="button" class="modal-nav-btn mono" id="modalPrevProject">&larr; Prev Project</button>
+          <button type="button" class="modal-nav-btn mono" id="modalNextProject">Next Project &rarr;</button>
+          <button type="button" class="modal-close-btn mono" id="modalClose">Close (Esc)</button>
         </div>
       </div>
 
@@ -324,27 +375,30 @@
         <div class="modal-viewer">
           <div class="modal-stage" id="modalStage">
             <div class="cad-plate-bar">
-              <span class="cad-plate-tag" id="modalTag"></span>
+              <span class="cad-plate-tag mono" id="modalTag"></span>
               <div class="cad-plate-controls">
-                <button type="button" class="plate-btn" id="modalToggleVideo">Pause</button>
-                <button type="button" class="plate-btn" id="modalPrevView">&lsaquo; Prev View</button>
-                <button type="button" class="plate-btn" id="modalNextView">Next View &rsaquo;</button>
+                <button type="button" class="plate-btn mono" id="modalToggleVideo">Pause</button>
+                <button type="button" class="plate-btn mono" id="modalPrevView">&lsaquo; Prev View</button>
+                <button type="button" class="plate-btn mono" id="modalNextView">Next View &rsaquo;</button>
               </div>
             </div>
           </div>
-          <p class="modal-caption" id="modalCaption"></p>
+          <div class="modal-caption-bar">
+            <span class="modal-view-name mono" id="modalViewName"></span>
+            <span class="modal-caption" id="modalCaption"></span>
+          </div>
           <div class="modal-view-tabs" id="modalViewTabs"></div>
         </div>
 
         <div class="modal-details-grid">
           <div class="modal-panel">
-            <h3 class="modal-panel-heading">Key Specifications</h3>
+            <h3 class="modal-panel-heading mono">Key Specifications</h3>
             <table class="spec-table">
               <tbody id="modalSpecs"></tbody>
             </table>
           </div>
           <div class="modal-panel">
-            <h3 class="modal-panel-heading">Design &amp; Iteration Notes</h3>
+            <h3 class="modal-panel-heading mono">Design &amp; Iteration Notes</h3>
             <ul class="notes-list" id="modalNotes"></ul>
           </div>
         </div>
@@ -352,7 +406,7 @@
     </div>
   </div>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>

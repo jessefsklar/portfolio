@@ -3,9 +3,9 @@
     {
       id: "dr4b",
       season: "centerstage",
-      seasonLabel: "FTC 17036 · 2023–2024 Centerstage",
+      seasonLabel: "FTC 17036 · 2023–2024 CENTERSTAGE",
       title: "3D-Printed Double Reverse Four Bar (DR4B) & Hang Hook",
-      summary: "Vertical lift and integrated endgame rigging hook designed in Onshape to replace string-driven linear slides, eliminating cable failures while keeping the center of mass inside the chassis footprint.",
+      summary: "Replaced failure-prone string slides with a 3D-printed DR4B and integrated hang hook. Geared 1:2 on dual 60 RPM motors; cleared the 14\" stage door and survived full-robot hang loads after iterating to 100% infill.",
       links: [
         { label: "Open DR4B in Onshape ↗", url: "https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/dc2748323ef0efaec3986b7c", secondary: false },
         { label: "Full Robot Assembly in Onshape ↗", url: "https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9", secondary: true }
@@ -22,21 +22,21 @@
         ["Control integration:", "Paired motor encoders with software hard-stops and a gravity-compensating feedforward hold constant for steady high-backdrop scoring."]
       ],
       media: [
-        { type: "video", label: "Motion Loop", src: "assets/dr4b_motion.mp4", tag: "Kinematic Loop", caption: "Full Double Reverse Four Bar lift cycle modeled in Onshape." },
-        { type: "image", label: "Translucent Gears", src: "assets/dr4b_translucent_side.png", tag: "Translucent Side", caption: "Translucent side view showing internal 3D-printed herringbone gear mesh and integrated hang hook." },
-        { type: "image", label: "Side Ortho", src: "assets/dr4b_solid_side.png", tag: "Side Ortho", caption: "Side orthographic elevation showing linkage geometry and rear rigging hook profile." },
-        { type: "image", label: "Isometric", src: "assets/dr4b_iso_top.jpg", tag: "Isometric Assembly", caption: "Isometric view of the dual-side DR4B mounted to vertical goBILDA channels." },
-        { type: "image", label: "Extended Iso", src: "assets/dr4b_iso_extended.png", tag: "Extended Isometric", caption: "Extended lift posture showing parallel linkage alignment and herringbone gear towers." },
-        { type: "image", label: "Front Ortho", src: "assets/dr4b_front_ortho.png", tag: "Front Ortho", caption: "Front orthographic view highlighting left/right symmetry and compact internal spacing." },
-        { type: "image", label: "Built Hardware", photo: true, src: "assets/robot_dr4b_built.jpg", tag: "Built Hardware", caption: "Competition-ready FTC 17036 robot showing the 3D-printed DR4B lift, herringbone gears, and 3D-printed side panels." }
+        { type: "video", label: "Motion Loop", src: "assets/dr4b_motion.mp4", poster: "assets/dr4b_iso_top.jpg", tag: "KINEMATIC LOOP", caption: "Full Double Reverse Four Bar lift cycle modeled in Onshape." },
+        { type: "image", label: "Translucent Gears", src: "assets/dr4b_translucent_side.png", tag: "TRANSLUCENT SIDE", caption: "Translucent side view showing internal 3D-printed herringbone gear mesh and integrated hang hook." },
+        { type: "image", label: "Side Ortho", src: "assets/dr4b_solid_side.png", tag: "SIDE ORTHO", caption: "Side orthographic elevation showing linkage geometry and rear rigging hook profile." },
+        { type: "image", label: "Isometric", src: "assets/dr4b_iso_top.jpg", tag: "ISOMETRIC ASSEMBLY", caption: "Isometric view of the dual-side DR4B mounted to vertical goBILDA channels." },
+        { type: "image", label: "Extended Iso", src: "assets/dr4b_iso_extended.png", tag: "EXTENDED ISOMETRIC", caption: "Extended lift posture showing parallel linkage alignment and herringbone gear towers." },
+        { type: "image", label: "Front Ortho", src: "assets/dr4b_front_ortho.png", tag: "FRONT ORTHO", caption: "Front orthographic view highlighting left/right symmetry and compact internal spacing." },
+        { type: "image", label: "Built Hardware", photo: true, src: "assets/robot_dr4b_built.jpg", tag: "BUILT HARDWARE", caption: "Competition-ready FTC 17036 robot showing the 3D-printed DR4B lift, herringbone gears, and 3D-printed side panels." }
       ]
     },
     {
       id: "ee",
       season: "centerstage",
-      seasonLabel: "FTC 17036 · 2023–2024 Centerstage",
+      seasonLabel: "FTC 17036 · 2023–2024 CENTERSTAGE",
       title: "3-Jointed Dual-Pixel End-Effector & Active Intake",
-      summary: "Servo-actuated two-stage arm and dual-pixel claw paired with a five-iteration active intake and modular alignment tray that indexes game elements inside the robot for repeatable handoff.",
+      summary: "Two-stage Axon MAX servo arm and dual-pixel claw fed by a 5-revision intake. Swappable snap-in tray guides cut print waste during alignment tuning.",
       links: [
         { label: "Inspect Full Robot in Onshape ↗", url: "https://cad.onshape.com/documents/2e3600dfc4b156dc0fa736eb/w/8191c4534c583428a398c174/e/7e6c9d6f6b847ecf3833d0c9", secondary: false }
       ],
@@ -52,19 +52,19 @@
         ["Automated handoff:", "Arm transitions ran on a single-button finite state machine synchronized with an auto-retracting intake to eliminate floor drag during transit."]
       ],
       media: [
-        { type: "image", label: "Stowed Pickup", src: "assets/ee_stowed_iso.jpg", tag: "Stowed Pickup Iso", caption: "Stowed end-effector picking two hexagonal pixels from the modular intake tray." },
-        { type: "image", label: "Deployed Scoring", src: "assets/ee_deployed_iso.png", tag: "Deployed Scoring", caption: "Two-stage servo arm deployed out of the robot holding two pixels for backdrop placement." },
-        { type: "image", label: "Side Ortho", src: "assets/ee_side_ortho.png", tag: "Side Ortho", caption: "Side orthographic profile showing intake ramp geometry and extended wrist angle." },
-        { type: "image", label: "Top Layout", src: "assets/ee_top_ortho.png", tag: "Top Layout", caption: "Top orthographic view detailing dual-servo arm layout, Yellow Jacket motor, and pixel tray nesting." },
-        { type: "image", label: "Built Hardware", photo: true, src: "assets/robot_ee_built.jpg", tag: "Built Hardware", caption: "Physical 3-jointed 3D-printed end-effector holding two pixels positioned at the CENTERSTAGE backdrop." }
+        { type: "image", label: "Stowed Pickup", src: "assets/ee_stowed_iso.jpg", tag: "STOWED PICKUP ISO", caption: "Stowed end-effector picking two hexagonal pixels from the modular intake tray." },
+        { type: "image", label: "Deployed Scoring", src: "assets/ee_deployed_iso.png", tag: "DEPLOYED SCORING", caption: "Two-stage servo arm deployed out of the robot holding two pixels for backdrop placement." },
+        { type: "image", label: "Side Ortho", src: "assets/ee_side_ortho.png", tag: "SIDE ORTHO", caption: "Side orthographic profile showing intake ramp geometry and extended wrist angle." },
+        { type: "image", label: "Top Layout", src: "assets/ee_top_ortho.png", tag: "TOP LAYOUT", caption: "Top orthographic view detailing dual-servo arm layout, Yellow Jacket motor, and pixel tray nesting." },
+        { type: "image", label: "Built Hardware", photo: true, src: "assets/robot_ee_built.jpg", tag: "BUILT HARDWARE", caption: "Physical 3-jointed 3D-printed end-effector holding two pixels positioned at the CENTERSTAGE backdrop." }
       ]
     },
     {
       id: "slides",
       season: "powerplay",
-      seasonLabel: "FTC 17036 · 2022–2023 Powerplay",
+      seasonLabel: "FTC 17036 · 2022–2023 POWERPLAY",
       title: "Dual-Stage MiSUMi Linear Slides & Herringbone Cone Claw",
-      summary: "High-reach vertical telescoping lift and synchronized 3D-printed herringbone-gear claw engineered for fast cone stacking on high junctions during the 2022–2023 Powerplay season.",
+      summary: "Dual-stage MiSUMi linear slides with custom printed pulley blocks and a synchronized herringbone-gear claw. Cable maintenance on this lift directly motivated the zero-string DR4B the next season.",
       links: [],
       specs: [
         ["Slides", "Dual multi-stage MiSUMi aluminum slides with custom 3D-printed caps"],
@@ -75,13 +75,13 @@
       notes: [
         ["High-speed vertical reach:", "Balanced dual-motor spool torque with low-friction MiSUMi extrusions and custom printed pulley blocks to cycle cones quickly in autonomous and teleop."],
         ["Cross-season engineering insight:", "Field maintenance on string-tensioned slides exposed cable wear and re-stringing downtime—directly motivating the zero-string DR4B architecture the following season."],
-        ["Season recognition:", "Powered 17036 to NJ Southern League Tournament Event Champion, Control Award Winner, and NJ State Championship Turnpike Division Finalist Alliance."]
+        ["Season recognition:", "Ran through the 2022–23 season as 17036 won NJ Southern League Event Champion, Control Award, and NJ State Turnpike Division Finalist Alliance."]
       ],
       media: [
-        { type: "video", label: "Motion Loop", src: "assets/slides_motion.mp4", tag: "Telescoping Loop", caption: "Full extension and retraction cycle of the dual-stage MiSUMi linear slides." },
-        { type: "image", label: "Front Iso", src: "assets/slides_front_iso.png", tag: "Front Isometric", caption: "Front isometric assembly showing MiSUMi slides, 3D-printed caps, and herringbone-gear cone claw." },
-        { type: "image", label: "Side Ortho", src: "assets/slides_side_ortho.png", tag: "Side Ortho", caption: "Side orthographic view showing base spool drive alignment and angled claw clearance." },
-        { type: "image", label: "Rear Spool Drive", src: "assets/slides_rear_iso.png", tag: "Rear Spool Drive", caption: "Rear isometric view of the dual-motor base winch and structural channel bracing." }
+        { type: "video", label: "Motion Loop", src: "assets/slides_motion.mp4", poster: "assets/slides_front_iso.png", tag: "TELESCOPING LOOP", caption: "Full extension and retraction cycle of the dual-stage MiSUMi linear slides." },
+        { type: "image", label: "Front Iso", src: "assets/slides_front_iso.png", tag: "FRONT ISOMETRIC", caption: "Front isometric assembly showing MiSUMi slides, 3D-printed caps, and herringbone-gear cone claw." },
+        { type: "image", label: "Side Ortho", src: "assets/slides_side_ortho.png", tag: "SIDE ORTHO", caption: "Side orthographic view showing base spool drive alignment and angled claw clearance." },
+        { type: "image", label: "Rear Spool Drive", src: "assets/slides_rear_iso.png", tag: "REAR SPOOL DRIVE", caption: "Rear isometric view of the dual-motor base winch and structural channel bracing." }
       ]
     }
   ];
@@ -97,6 +97,7 @@
   const modalLinks = document.getElementById("modalLinks");
   const modalStage = document.getElementById("modalStage");
   const modalTag = document.getElementById("modalTag");
+  const modalViewName = document.getElementById("modalViewName");
   const modalCaption = document.getElementById("modalCaption");
   const modalViewTabs = document.getElementById("modalViewTabs");
   const modalSpecs = document.getElementById("modalSpecs");
@@ -112,13 +113,8 @@
     showToast._t = setTimeout(() => toast.classList.remove("show"), 2400);
   }
 
-  function getVisibleProjects() {
-    return PROJECTS;
-  }
-
   function renderModalMedia() {
-    const visible = getVisibleProjects();
-    const project = visible[modalProjectIndex];
+    const project = PROJECTS[modalProjectIndex];
     if (!project) return;
     const item = project.media[modalViewIndex];
     if (!item) return;
@@ -129,7 +125,9 @@
     let el;
     if (item.type === "video") {
       el = document.createElement("video");
-      el.src = item.src;
+      el.preload = "metadata";
+      if (item.poster) el.poster = item.poster;
+      el.src = item.src + "#t=0.1";
       el.autoplay = true;
       el.loop = true;
       el.muted = true;
@@ -145,6 +143,7 @@
     modalStage.insertBefore(el, modalStage.firstChild);
 
     modalTag.textContent = item.tag;
+    if (modalViewName) modalViewName.textContent = item.tag;
     modalCaption.textContent = item.caption;
 
     if (item.type === "video") {
@@ -166,12 +165,11 @@
   }
 
   function renderModalProject() {
-    const visible = getVisibleProjects();
-    const project = visible[modalProjectIndex];
+    const project = PROJECTS[modalProjectIndex];
     if (!project) return;
 
     modalSeason.textContent = project.seasonLabel;
-    modalCounter.textContent = "Project " + (modalProjectIndex + 1) + " of " + visible.length;
+    modalCounter.textContent = "Project " + (modalProjectIndex + 1) + " of " + PROJECTS.length;
     modalTitle.textContent = project.title;
     modalSummary.textContent = project.summary;
 
@@ -181,7 +179,7 @@
       a.href = lnk.url;
       a.target = "_blank";
       a.rel = "noopener noreferrer";
-      a.className = "onshape-btn" + (lnk.secondary ? " secondary" : "");
+      a.className = "onshape-btn mono" + (lnk.secondary ? " secondary" : "");
       a.textContent = lnk.label;
       modalLinks.appendChild(a);
     });
@@ -191,7 +189,7 @@
     project.media.forEach((m, idx) => {
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "view-tab" + (idx === modalViewIndex ? " active" : "");
+      btn.className = "view-tab mono" + (idx === modalViewIndex ? " active" : "");
       btn.textContent = m.label;
       btn.addEventListener("click", () => {
         modalViewIndex = idx;
@@ -228,8 +226,7 @@
   }
 
   function openProjectModal(projectId) {
-    const visible = getVisibleProjects();
-    const foundIndex = visible.findIndex((p) => p.id === projectId);
+    const foundIndex = PROJECTS.findIndex((p) => p.id === projectId);
     modalProjectIndex = foundIndex >= 0 ? foundIndex : 0;
     modalViewIndex = 0;
     modal.classList.add("open");
@@ -245,8 +242,22 @@
     if (media) media.remove();
   }
 
-  document.querySelectorAll("[data-project-open]").forEach((tile) => {
-    tile.addEventListener("click", () => openProjectModal(tile.dataset.projectOpen));
+  document.querySelectorAll(".project-tile").forEach((tile) => {
+    const projectId = tile.dataset.projectOpen;
+    if (!projectId) return;
+    tile.addEventListener("click", (e) => {
+      if (e.target.closest("a")) return;
+      openProjectModal(projectId);
+    });
+    const plate = tile.querySelector(".tile-plate");
+    if (plate) {
+      plate.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openProjectModal(projectId);
+        }
+      });
+    }
   });
 
   document.getElementById("modalClose").addEventListener("click", closeProjectModal);
@@ -255,32 +266,28 @@
   });
 
   document.getElementById("modalPrevProject").addEventListener("click", () => {
-    const len = getVisibleProjects().length;
-    modalProjectIndex = (modalProjectIndex - 1 + len) % len;
+    modalProjectIndex = (modalProjectIndex - 1 + PROJECTS.length) % PROJECTS.length;
     modalViewIndex = 0;
     renderModalProject();
   });
 
   document.getElementById("modalNextProject").addEventListener("click", () => {
-    const len = getVisibleProjects().length;
-    modalProjectIndex = (modalProjectIndex + 1) % len;
+    modalProjectIndex = (modalProjectIndex + 1) % PROJECTS.length;
     modalViewIndex = 0;
     renderModalProject();
   });
 
   document.getElementById("modalPrevView").addEventListener("click", () => {
-    const project = getVisibleProjects()[modalProjectIndex];
+    const project = PROJECTS[modalProjectIndex];
     if (!project) return;
-    const len = project.media.length;
-    modalViewIndex = (modalViewIndex - 1 + len) % len;
+    modalViewIndex = (modalViewIndex - 1 + project.media.length) % project.media.length;
     renderModalMedia();
   });
 
   document.getElementById("modalNextView").addEventListener("click", () => {
-    const project = getVisibleProjects()[modalProjectIndex];
+    const project = PROJECTS[modalProjectIndex];
     if (!project) return;
-    const len = project.media.length;
-    modalViewIndex = (modalViewIndex + 1) % len;
+    modalViewIndex = (modalViewIndex + 1) % project.media.length;
     renderModalMedia();
   });
 
@@ -303,22 +310,33 @@
     if (e.key === "ArrowRight") document.getElementById("modalNextView").click();
   });
 
-  // Copy email buttons
+  // Copy email buttons with inline "Copied" state
   document.querySelectorAll("[data-copy-email]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const email = btn.dataset.copyEmail;
+      const originalLabel = btn.dataset.originalLabel || btn.textContent;
+      btn.dataset.originalLabel = originalLabel;
+
+      function markCopied() {
+        btn.textContent = "Copied";
+        btn.classList.add("copied");
+        clearTimeout(btn._copyTimer);
+        btn._copyTimer = setTimeout(() => {
+          btn.textContent = originalLabel;
+          btn.classList.remove("copied");
+        }, 2000);
+        showToast("Copied " + email);
+      }
+
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(email).then(
-          () => showToast("Copied " + email),
-          () => fallbackCopy(email)
-        );
+        navigator.clipboard.writeText(email).then(markCopied, () => fallbackCopy(email, markCopied));
       } else {
-        fallbackCopy(email);
+        fallbackCopy(email, markCopied);
       }
     });
   });
 
-  function fallbackCopy(text) {
+  function fallbackCopy(text, onSuccess) {
     const ta = document.createElement("textarea");
     ta.value = text;
     ta.style.position = "fixed";
@@ -327,7 +345,7 @@
     ta.select();
     try {
       document.execCommand("copy");
-      showToast("Copied " + text);
+      if (onSuccess) onSuccess();
     } catch (e) {
       showToast(text);
     }
