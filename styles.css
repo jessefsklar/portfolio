@@ -608,16 +608,17 @@ button {
 /* Experience & Resume */
 .exp-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-  gap: 32px;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 0;
   align-items: stretch;
 }
 
 .timeline {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 0;
   height: 100%;
+  padding-right: 36px;
 }
 
 .exp-card {
@@ -626,13 +627,19 @@ button {
   flex-direction: column;
   justify-content: center;
   background: transparent;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 18px 22px;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
 }
 
-.exp-card.featured {
-  border-left: 2px solid var(--accent);
+.exp-card:first-child {
+  padding-top: 0;
+}
+
+.exp-card:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
 }
 
 .exp-head {
@@ -673,15 +680,27 @@ button {
 .sidebar-stack {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 0;
   height: 100%;
+  padding-left: 36px;
+  border-left: 1px solid var(--border);
 }
 
 .side-card {
   background: transparent;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 16px 18px;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+}
+
+.side-card:first-child {
+  padding-top: 0;
+}
+
+.side-card:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
 }
 
 .side-card h3 {
@@ -690,9 +709,7 @@ button {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--accent-text);
-  margin: 0 0 10px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--border);
+  margin: 0 0 12px;
 }
 
 .edu-item {
@@ -756,14 +773,24 @@ button {
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  gap: 0;
 }
 
 .skill-col {
   background: transparent;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 20px;
+  border: none;
+  border-radius: 0;
+  border-right: 1px solid var(--border);
+  padding: 4px 28px;
+}
+
+.skill-col:first-child {
+  padding-left: 0;
+}
+
+.skill-col:last-child {
+  border-right: none;
+  padding-right: 0;
 }
 
 .skill-col h3 {
@@ -772,23 +799,33 @@ button {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--accent-text);
-  margin: 0 0 14px;
+  margin: 0 0 12px;
 }
 
 .tag-list {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  flex-direction: column;
+  gap: 0;
 }
 
 .skill-tag {
-  font-size: 0.82rem;
+  font-size: 0.88rem;
   font-weight: 500;
   color: #ffffff;
   background: transparent;
-  border: 1px solid var(--border);
-  padding: 5px 10px;
-  border-radius: 4px;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid rgba(35, 44, 58, 0.7);
+  padding: 9px 0;
+}
+
+.skill-tag:first-child {
+  padding-top: 2px;
+}
+
+.skill-tag:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
 }
 
 /* Contact / Footer */
@@ -1111,9 +1148,31 @@ button {
   .exp-grid {
     grid-template-columns: 1fr;
   }
+  .timeline {
+    padding-right: 0;
+    padding-bottom: 24px;
+  }
+  .sidebar-stack {
+    padding-left: 0;
+    border-left: none;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
   .subsystems-grid,
   .skills-grid {
     grid-template-columns: 1fr;
+  }
+  .skill-col {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+    padding: 22px 0;
+  }
+  .skill-col:first-child {
+    padding-top: 0;
+  }
+  .skill-col:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
   }
   .contact-box {
     justify-content: center;
