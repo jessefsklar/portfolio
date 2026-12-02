@@ -92,15 +92,6 @@ button {
   color: var(--text);
 }
 
-.brand-tag {
-  font-size: 0.74rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: var(--text-muted);
-  border-left: 1px solid var(--border-strong);
-  padding-left: 12px;
-}
-
 .nav-links {
   display: flex;
   align-items: center;
@@ -148,8 +139,7 @@ button {
 
 /* Hero */
 .hero {
-  padding: 64px 0 48px;
-  border-bottom: 1px solid var(--border);
+  padding: 56px 0 36px;
 }
 
 .hero-grid {
@@ -277,26 +267,26 @@ button {
 
 /* About / Highlights Strip */
 .metrics-strip {
-  padding: 28px 0;
-  border-bottom: 1px solid var(--border);
+  padding: 20px 0 40px;
 }
 
 .metrics-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--surface);
-  overflow: hidden;
 }
 
 .metric-cell {
-  padding: 18px 20px;
+  padding: 8px 24px;
   border-right: 1px solid var(--border);
+}
+
+.metric-cell:first-child {
+  padding-left: 0;
 }
 
 .metric-cell:last-child {
   border-right: none;
+  padding-right: 0;
 }
 
 .metric-value {
@@ -1134,20 +1124,17 @@ button {
   }
   .metrics-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 20px;
   }
   .metric-cell:nth-child(2) {
     border-right: none;
   }
-  .metric-cell:nth-child(1),
-  .metric-cell:nth-child(2) {
-    border-bottom: 1px solid var(--border);
+  .metric-cell:nth-child(3) {
+    padding-left: 0;
   }
 }
 
 @media (max-width: 680px) {
-  .brand-tag {
-    display: none;
-  }
   .menu-toggle {
     display: inline-flex;
   }
