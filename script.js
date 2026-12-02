@@ -1,26 +1,26 @@
 (function () {
   const MEDIA = {
     dr4b: [
-      { type: "video", src: "assets/dr4b_motion.mp4", tag: "SIM // KINEMATIC LOOP", caption: "Full Double Reverse Four Bar lift cycle modeled in Onshape." },
-      { type: "image", src: "assets/dr4b_translucent_side.png", tag: "FIG 01 // TRANSLUCENT SIDE", caption: "Translucent side view showing internal 3D-printed herringbone gear mesh and integrated hang hook." },
-      { type: "image", src: "assets/dr4b_solid_side.png", tag: "FIG 02 // SOLID SIDE ORTHO", caption: "Side orthographic elevation showing linkage geometry and rear rigging hook profile." },
-      { type: "image", src: "assets/dr4b_iso_top.jpg", tag: "FIG 03 // ISOMETRIC ASSEMBLY", caption: "Isometric view of the dual-side DR4B mounted to vertical goBILDA channels." },
-      { type: "image", src: "assets/dr4b_iso_extended.png", tag: "FIG 04 // EXTENDED ISOMETRIC", caption: "Extended lift posture showing parallel linkage alignment and herringbone gear towers." },
-      { type: "image", src: "assets/dr4b_front_ortho.png", tag: "FIG 05 // FRONT ORTHO", caption: "Front orthographic view highlighting left/right symmetry and compact internal spacing." },
-      { type: "image", photo: true, src: "assets/robot_dr4b_built.jpg", tag: "PHOTO // BUILT HARDWARE", caption: "Competition-ready FTC 17036 robot showing the 3D-printed DR4B lift, herringbone gears, and 3D-printed side panels." }
+      { type: "video", src: "assets/dr4b_motion.mp4", tag: "Kinematic Loop", caption: "Full Double Reverse Four Bar lift cycle modeled in Onshape." },
+      { type: "image", src: "assets/dr4b_translucent_side.png", tag: "Translucent Side", caption: "Translucent side view showing internal 3D-printed herringbone gear mesh and integrated hang hook." },
+      { type: "image", src: "assets/dr4b_solid_side.png", tag: "Side Ortho", caption: "Side orthographic elevation showing linkage geometry and rear rigging hook profile." },
+      { type: "image", src: "assets/dr4b_iso_top.jpg", tag: "Isometric Assembly", caption: "Isometric view of the dual-side DR4B mounted to vertical goBILDA channels." },
+      { type: "image", src: "assets/dr4b_iso_extended.png", tag: "Extended Isometric", caption: "Extended lift posture showing parallel linkage alignment and herringbone gear towers." },
+      { type: "image", src: "assets/dr4b_front_ortho.png", tag: "Front Ortho", caption: "Front orthographic view highlighting left/right symmetry and compact internal spacing." },
+      { type: "image", photo: true, src: "assets/robot_dr4b_built.jpg", tag: "Built Hardware", caption: "Competition-ready FTC 17036 robot showing the 3D-printed DR4B lift, herringbone gears, and 3D-printed side panels." }
     ],
     ee: [
-      { type: "image", src: "assets/ee_stowed_iso.jpg", tag: "FIG 01 // STOWED PICKUP ISO", caption: "Stowed end-effector picking two hexagonal pixels from the modular intake tray." },
-      { type: "image", src: "assets/ee_deployed_iso.png", tag: "FIG 02 // DEPLOYED SCORING", caption: "Two-stage servo arm deployed out of the robot holding two pixels for backdrop placement." },
-      { type: "image", src: "assets/ee_side_ortho.png", tag: "FIG 03 // SIDE ORTHO", caption: "Side orthographic profile showing intake ramp geometry and extended wrist angle." },
-      { type: "image", src: "assets/ee_top_ortho.png", tag: "FIG 04 // TOP LAYOUT", caption: "Top orthographic view detailing dual-servo arm layout, Yellow Jacket motor, and pixel tray nesting." },
-      { type: "image", photo: true, src: "assets/robot_ee_built.jpg", tag: "PHOTO // BUILT HARDWARE", caption: "Physical 3-jointed 3D-printed end-effector holding two pixels positioned at the CENTERSTAGE backdrop." }
+      { type: "image", src: "assets/ee_stowed_iso.jpg", tag: "Stowed Pickup Iso", caption: "Stowed end-effector picking two hexagonal pixels from the modular intake tray." },
+      { type: "image", src: "assets/ee_deployed_iso.png", tag: "Deployed Scoring", caption: "Two-stage servo arm deployed out of the robot holding two pixels for backdrop placement." },
+      { type: "image", src: "assets/ee_side_ortho.png", tag: "Side Ortho", caption: "Side orthographic profile showing intake ramp geometry and extended wrist angle." },
+      { type: "image", src: "assets/ee_top_ortho.png", tag: "Top Layout", caption: "Top orthographic view detailing dual-servo arm layout, Yellow Jacket motor, and pixel tray nesting." },
+      { type: "image", photo: true, src: "assets/robot_ee_built.jpg", tag: "Built Hardware", caption: "Physical 3-jointed 3D-printed end-effector holding two pixels positioned at the CENTERSTAGE backdrop." }
     ],
     slides: [
-      { type: "video", src: "assets/slides_motion.mp4", tag: "SIM // TELESCOPING LOOP", caption: "Full extension and retraction cycle of the dual-stage MiSUMi linear slides." },
-      { type: "image", src: "assets/slides_front_iso.png", tag: "FIG 01 // FRONT ISOMETRIC", caption: "Front isometric assembly showing MiSUMi slides, 3D-printed caps, and herringbone-gear cone claw." },
-      { type: "image", src: "assets/slides_side_ortho.png", tag: "FIG 02 // SIDE ORTHO", caption: "Side orthographic view showing base spool drive alignment and angled claw clearance." },
-      { type: "image", src: "assets/slides_rear_iso.png", tag: "FIG 03 // REAR SPOOL DRIVE", caption: "Rear isometric view of the dual-motor base winch and structural channel bracing." }
+      { type: "video", src: "assets/slides_motion.mp4", tag: "Telescoping Loop", caption: "Full extension and retraction cycle of the dual-stage MiSUMi linear slides." },
+      { type: "image", src: "assets/slides_front_iso.png", tag: "Front Isometric", caption: "Front isometric assembly showing MiSUMi slides, 3D-printed caps, and herringbone-gear cone claw." },
+      { type: "image", src: "assets/slides_side_ortho.png", tag: "Side Ortho", caption: "Side orthographic view showing base spool drive alignment and angled claw clearance." },
+      { type: "image", src: "assets/slides_rear_iso.png", tag: "Rear Spool Drive", caption: "Rear isometric view of the dual-motor base winch and structural channel bracing." }
     ]
   };
 

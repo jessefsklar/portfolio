@@ -13,8 +13,8 @@
   --accent-text: #60a5fa;
   --cad-bg: #ffffff;
   --radius: 6px;
-  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-sans);
 }
 
 *, *::before, *::after {
@@ -85,16 +85,17 @@ button {
 }
 
 .brand-name {
-  font-size: 0.98rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--text);
 }
 
 .brand-tag {
-  font-family: var(--font-mono);
   font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
   color: var(--text-muted);
   border-left: 1px solid var(--border-strong);
   padding-left: 12px;
@@ -119,9 +120,9 @@ button {
 }
 
 .nav-resume-btn {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  padding: 7px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 7px 14px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
   color: var(--text) !important;
@@ -159,8 +160,8 @@ button {
 }
 
 .eyebrow {
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.78rem;
+  font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent-text);
@@ -168,22 +169,24 @@ button {
 }
 
 .hero h1 {
-  font-size: clamp(2rem, 4vw, 2.85rem);
-  font-weight: 600;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  font-size: clamp(2.15rem, 4.2vw, 3rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
   margin: 0 0 18px;
   color: var(--text);
 }
 
 .hero-lead {
   font-size: 1.06rem;
+  font-weight: 500;
   color: var(--text);
   margin: 0 0 14px;
 }
 
 .hero-bio {
   font-size: 0.95rem;
+  font-weight: 400;
   color: var(--text-2);
   margin: 0 0 22px;
 }
@@ -192,13 +195,13 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 8px 14px;
+  padding: 9px 14px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-left: 3px solid var(--accent);
   border-radius: 4px;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.82rem;
+  font-weight: 500;
   color: var(--text);
   margin-bottom: 24px;
 }
@@ -217,7 +220,7 @@ button {
   padding: 10px 16px;
   border-radius: var(--radius);
   font-size: 0.88rem;
-  font-weight: 500;
+  font-weight: 600;
   border: 1px solid transparent;
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
@@ -297,9 +300,8 @@ button {
 }
 
 .metric-value {
-  font-family: var(--font-mono);
-  font-size: 1.2rem;
-  font-weight: 500;
+  font-size: 1.24rem;
+  font-weight: 700;
   color: var(--text);
   margin-bottom: 5px;
 }
@@ -326,8 +328,8 @@ button {
 }
 
 .section-kicker {
-  font-family: var(--font-mono);
   font-size: 0.74rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent-text);
@@ -335,9 +337,9 @@ button {
 }
 
 .section-title {
-  font-size: 1.65rem;
-  font-weight: 600;
-  letter-spacing: -0.015em;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   margin: 0;
   color: var(--text);
 }
@@ -362,9 +364,9 @@ button {
   background: transparent;
   border: none;
   color: var(--text-2);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  padding: 7px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 7px 13px;
   border-radius: 4px;
   transition: background 0.15s ease, color 0.15s ease;
 }
@@ -411,7 +413,7 @@ button {
 
 .project-title {
   font-size: 1.15rem;
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.28;
   margin: 0 0 8px;
   color: var(--text);
@@ -472,12 +474,12 @@ button {
 }
 
 .cad-plate-tag {
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.68rem;
+  font-weight: 600;
   color: #1e293b;
   background: rgba(241, 245, 249, 0.94);
   border: 1px solid #cbd5e1;
-  padding: 2px 7px;
+  padding: 2px 8px;
   border-radius: 3px;
 }
 
@@ -488,8 +490,8 @@ button {
 }
 
 .plate-btn {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
+  font-weight: 600;
   color: #0f172a;
   background: rgba(255, 255, 255, 0.96);
   border: 1px solid #94a3b8;
@@ -538,9 +540,9 @@ button {
 
 .view-tab {
   text-align: left;
-  font-family: var(--font-mono);
-  font-size: 0.69rem;
-  padding: 5px 8px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 5px 9px;
   border-radius: 4px;
   background: var(--bg);
   border: 1px solid var(--border);
@@ -577,8 +579,8 @@ button {
   background: transparent;
   border: none;
   border-bottom: 2px solid transparent;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.73rem;
+  font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--text-muted);
@@ -626,9 +628,8 @@ button {
 
 .spec-table th {
   text-align: left;
-  font-family: var(--font-mono);
-  font-size: 0.71rem;
-  font-weight: 500;
+  font-size: 0.73rem;
+  font-weight: 600;
   color: var(--text-muted);
   padding: 7px 12px 7px 0;
   vertical-align: top;
@@ -656,7 +657,7 @@ button {
 
 .notes-list strong {
   color: var(--text);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 /* Supporting Systems Row */
@@ -676,7 +677,7 @@ button {
 
 .subsystem-mini h3 {
   font-size: 0.98rem;
-  font-weight: 600;
+  font-weight: 700;
   margin: 0 0 8px;
   color: var(--text);
 }
@@ -727,15 +728,15 @@ button {
 }
 
 .exp-role {
-  font-size: 1.04rem;
-  font-weight: 600;
+  font-size: 1.05rem;
+  font-weight: 700;
   color: var(--text);
   margin: 0;
 }
 
 .exp-date {
-  font-family: var(--font-mono);
   font-size: 0.76rem;
+  font-weight: 600;
   color: var(--accent-text);
 }
 
@@ -774,10 +775,10 @@ button {
 }
 
 .side-card h3 {
-  font-family: var(--font-mono);
   font-size: 0.78rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   color: var(--accent-text);
   margin: 0 0 14px;
   padding-bottom: 10px;
@@ -856,8 +857,8 @@ button {
 }
 
 .skill-col h3 {
-  font-family: var(--font-mono);
   font-size: 0.8rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--accent-text);
@@ -902,8 +903,8 @@ button {
 }
 
 .contact-box h2 {
-  font-size: 1.35rem;
-  font-weight: 600;
+  font-size: 1.4rem;
+  font-weight: 700;
   margin: 0 0 6px;
 }
 
@@ -1121,8 +1122,8 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.76rem;
+  font-weight: 600;
   padding: 6px 11px;
   border-radius: 4px;
   background: var(--accent-soft);
