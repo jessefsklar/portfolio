@@ -413,8 +413,13 @@ button {
 
 .project-featured .tile-plate {
   flex: 1;
-  min-height: 290px;
+  min-height: 300px;
+  max-height: 370px;
   aspect-ratio: auto;
+}
+
+.project-featured .tile-plate img {
+  max-height: 334px;
 }
 
 .tile-plate img {
@@ -471,6 +476,7 @@ button {
 
 .project-featured .tile-body {
   padding: 24px 28px;
+  justify-content: center;
 }
 
 .tile-meta {
