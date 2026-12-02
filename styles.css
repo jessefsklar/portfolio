@@ -56,7 +56,7 @@ button {
   width: 100%;
   max-width: none;
   margin: 0;
-  padding: 0 clamp(20px, 2.5vw, 44px);
+  padding: 0 clamp(24px, 6vw, 96px);
 }
 
 /* Header */
@@ -150,11 +150,11 @@ button {
 }
 
 .hero h1 {
-  font-size: clamp(3.4rem, 7vw, 5.5rem);
+  font-size: clamp(3.1rem, 6.2vw, 4.9rem);
   font-weight: 800;
   line-height: 0.98;
   letter-spacing: -0.03em;
-  margin: 0 0 22px;
+  margin: 0 0 20px;
   color: var(--text);
 }
 
@@ -272,7 +272,7 @@ button {
 
 /* Sections */
 .section {
-  padding: 64px 0;
+  padding: 52px 0;
   border-bottom: 1px solid var(--border);
 }
 
@@ -282,7 +282,7 @@ button {
   align-items: flex-end;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 36px;
+  margin-bottom: 26px;
 }
 
 .section-kicker {
@@ -610,19 +610,19 @@ button {
 .timeline {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 14px;
   height: 100%;
 }
 
 .exp-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 20px 22px;
-}
-
-.exp-card:last-child {
-  flex: 1;
+  padding: 18px 22px;
 }
 
 .exp-card.featured {
@@ -667,7 +667,7 @@ button {
 .sidebar-stack {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 14px;
   height: 100%;
 }
 
@@ -675,11 +675,7 @@ button {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 20px;
-}
-
-.side-card:last-child {
-  flex: 1;
+  padding: 16px 18px;
 }
 
 .side-card h3 {
@@ -688,13 +684,13 @@ button {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--accent-text);
-  margin: 0 0 14px;
-  padding-bottom: 10px;
+  margin: 0 0 10px;
+  padding-bottom: 8px;
   border-bottom: 1px solid var(--border);
 }
 
 .edu-item {
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 
 .edu-item:last-child {
@@ -725,7 +721,7 @@ button {
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 7px;
   font-size: 0.85rem;
   color: var(--text-2);
 }
@@ -734,7 +730,7 @@ button {
   display: flex;
   justify-content: space-between;
   gap: 12px;
-  padding-bottom: 8px;
+  padding-bottom: 6px;
   border-bottom: 1px solid rgba(35, 44, 58, 0.65);
 }
 
