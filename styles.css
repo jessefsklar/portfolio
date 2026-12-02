@@ -625,14 +625,14 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: var(--surface);
+  background: transparent;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 18px 22px;
 }
 
 .exp-card.featured {
-  border-left: 3px solid var(--accent);
+  border-left: 2px solid var(--accent);
 }
 
 .exp-head {
@@ -678,7 +678,7 @@ button {
 }
 
 .side-card {
-  background: var(--surface);
+  background: transparent;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 16px 18px;
@@ -760,7 +760,7 @@ button {
 }
 
 .skill-col {
-  background: var(--surface);
+  background: transparent;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px;
@@ -785,8 +785,8 @@ button {
   font-size: 0.82rem;
   font-weight: 500;
   color: #ffffff;
-  background: var(--bg);
-  border: 1px solid var(--border-strong);
+  background: transparent;
+  border: 1px solid var(--border);
   padding: 5px 10px;
   border-radius: 4px;
 }
