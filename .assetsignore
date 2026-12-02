@@ -1,0 +1,11 @@
+.git
+.gitignore
+.assetsignore
+.DS_Store
+Thumbs.db
+node_modules
+.wrangler
+.env
+.env.*
+wrangler.jsonc
+README.md
