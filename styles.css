@@ -67,7 +67,7 @@ sup {
   width: 100%;
   max-width: none;
   margin: 0;
-  padding: 0 clamp(28px, 9vw, 150px);
+  padding: 0 clamp(24px, 5vw, 80px);
 }
 
 /* Header */
@@ -159,32 +159,32 @@ sup {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
-  gap: clamp(32px, 5vw, 72px);
+  grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
+  gap: clamp(28px, 3vw, 44px);
   align-items: center;
 }
 
 .hero h1 {
-  font-size: clamp(3.6rem, 7.2vw, 6rem);
+  font-size: clamp(4.2rem, 8.8vw, 7.6rem);
   font-weight: 700;
-  line-height: 0.95;
+  line-height: 0.92;
   text-transform: uppercase;
-  letter-spacing: -0.015em;
-  margin: 0 0 22px;
+  letter-spacing: -0.02em;
+  margin: 0 0 24px;
   color: var(--text);
 }
 
 .hero-lead {
-  font-size: clamp(1.06rem, 1.25vw, 1.2rem);
+  font-size: clamp(1.1rem, 1.35vw, 1.28rem);
   font-weight: 500;
-  line-height: 1.55;
+  line-height: 1.5;
   color: var(--text);
   margin: 0 0 18px;
-  max-width: 56ch;
+  max-width: none;
 }
 
 .hero-status {
-  font-size: clamp(0.98rem, 1.1vw, 1.06rem);
+  font-size: clamp(1rem, 1.15vw, 1.1rem);
   font-weight: 600;
   color: var(--accent-text);
   margin: 0 0 28px;
@@ -241,7 +241,7 @@ sup {
   overflow: hidden;
   margin: 0;
   width: 100%;
-  max-width: 440px;
+  max-width: 520px;
   justify-self: end;
 }
 
