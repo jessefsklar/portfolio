@@ -357,11 +357,13 @@ button {
   border-radius: var(--radius-lg);
   overflow: hidden;
   color: inherit;
-  transition: border-color 0.2s ease;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .project-tile:hover {
-  border-color: var(--accent);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+  border-color: var(--border-strong);
 }
 
 .project-featured {
@@ -541,8 +543,7 @@ button {
   transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
 }
 
-.tile-cta-btn:hover,
-.project-tile:hover .tile-cta-btn {
+.tile-cta-btn:hover {
   border-color: var(--accent);
   background: var(--accent-soft);
   color: var(--text);
@@ -989,10 +990,10 @@ button {
 }
 
 .contact-box {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 28px 30px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -1050,7 +1051,7 @@ button {
 }
 
 .project-modal-card {
-  width: min(1120px, 95vw);
+  width: min(1240px, 95vw);
   max-height: 92vh;
   background: var(--surface);
   border: 1px solid var(--border-strong);
@@ -1142,19 +1143,25 @@ button {
   overflow-y: auto;
   scroll-padding-top: 16px;
   padding: 24px 28px 28px;
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "viewer head"
+    "viewer details";
+  gap: 16px 28px;
+  align-items: start;
 }
 
 .modal-head {
+  grid-area: head;
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
 .modal-title {
-  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+  font-size: clamp(1.25rem, 2.1vw, 1.6rem);
   font-weight: 700;
   line-height: 1.22;
   text-transform: uppercase;
@@ -1164,7 +1171,7 @@ button {
 }
 
 .modal-summary {
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   font-weight: 400;
   line-height: 1.55;
   color: var(--text-2);
@@ -1172,6 +1179,9 @@ button {
 }
 
 .modal-viewer {
+  grid-area: viewer;
+  position: sticky;
+  top: 0;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -1182,7 +1192,7 @@ button {
   background: var(--cad-bg);
   box-shadow: inset 0 0 0 1px var(--cad-border);
   border-radius: var(--radius);
-  height: min(50vh, 430px);
+  height: min(56vh, 470px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1251,10 +1261,11 @@ button {
 }
 
 .modal-details-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-  gap: 24px;
-  padding-top: 18px;
+  grid-area: details;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 16px;
   border-top: 1px solid var(--border);
 }
 
@@ -1356,8 +1367,19 @@ button {
     border-bottom: none;
     padding-bottom: 0;
   }
+  .modal-scroll {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .modal-viewer {
+    position: static;
+  }
+  .modal-stage {
+    height: min(44vh, 360px);
+  }
   .modal-details-grid {
-    grid-template-columns: 1fr;
+    gap: 20px;
   }
   .exp-grid {
     grid-template-columns: 1fr;
