@@ -54,9 +54,9 @@ button {
 
 .container {
   width: 100%;
-  max-width: 1120px;
-  margin: 0 auto;
-  padding: 0 24px;
+  max-width: none;
+  margin: 0;
+  padding: 0 clamp(20px, 2.5vw, 44px);
 }
 
 /* Header */
@@ -180,14 +180,12 @@ button {
   font-size: 1.06rem;
   color: var(--text);
   margin: 0 0 14px;
-  max-width: 60ch;
 }
 
 .hero-bio {
   font-size: 0.95rem;
   color: var(--text-2);
   margin: 0 0 22px;
-  max-width: 62ch;
 }
 
 .target-bar {
@@ -345,7 +343,6 @@ button {
   font-size: 0.92rem;
   color: var(--text-2);
   margin: 6px 0 0;
-  max-width: 64ch;
 }
 
 /* Filter Tabs */
@@ -451,7 +448,6 @@ button {
   font-size: 0.94rem;
   color: var(--text-2);
   margin: 0;
-  max-width: 78ch;
 }
 
 /* Media Gallery Row */
