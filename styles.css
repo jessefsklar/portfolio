@@ -1074,12 +1074,36 @@ button {
 }
 
 @media (max-width: 920px) {
+  .hero {
+    padding: 52px 0 44px;
+  }
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 28px;
+    text-align: center;
+    justify-items: center;
+  }
+  .hero-lead,
+  .hero-status {
+    max-width: 52ch;
+    margin-left: auto;
+    margin-right: auto;
   }
   .portrait-frame {
     max-width: 280px;
+  }
+  .section-header {
+    justify-content: center;
+    text-align: center;
+  }
+  .projects-group-head::before {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+  .projects-group-title {
+    text-align: center;
   }
   .modal-details-grid {
     grid-template-columns: 1fr;
@@ -1091,15 +1115,29 @@ button {
   .skills-grid {
     grid-template-columns: 1fr;
   }
+  .contact-box {
+    justify-content: center;
+    text-align: center;
+  }
+  .contact-box .hero-actions {
+    justify-content: center;
+  }
   .metrics-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     row-gap: 20px;
   }
+  .metric-cell {
+    text-align: center;
+    padding: 8px 14px;
+  }
+  .metric-cell:first-child,
+  .metric-cell:nth-child(3) {
+    padding-left: 14px;
+  }
+  .metric-cell:last-child,
   .metric-cell:nth-child(2) {
     border-right: none;
-  }
-  .metric-cell:nth-child(3) {
-    padding-left: 0;
+    padding-right: 14px;
   }
 }
 
