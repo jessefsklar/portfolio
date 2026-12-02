@@ -134,7 +134,11 @@
             </div>
 
             <div class="project-details-band">
-              <div class="specs-pane">
+              <div class="details-tabs" data-detail-tabs role="tablist" aria-label="Project details">
+                <button type="button" class="detail-tab active" data-detail-target="specs" role="tab" aria-selected="true">Key Specifications</button>
+                <button type="button" class="detail-tab" data-detail-target="notes" role="tab" aria-selected="false">Design Notes</button>
+              </div>
+              <div class="specs-pane active" data-detail-panel="specs">
                 <h4 class="pane-heading">Key Specifications</h4>
                 <table class="spec-table">
                   <tbody>
@@ -157,7 +161,7 @@
                   </tbody>
                 </table>
               </div>
-              <div class="notes-pane">
+              <div class="notes-pane" data-detail-panel="notes">
                 <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
                 <ul class="notes-list">
                   <li><strong>Failure &amp; structural iteration:</strong> Initial partial-infill print snapped during full-robot hang testing; reprinting load-bearing links at 100% infill survived months of match play without wear.</li>
@@ -204,7 +208,11 @@
             </div>
 
             <div class="project-details-band">
-              <div class="specs-pane">
+              <div class="details-tabs" data-detail-tabs role="tablist" aria-label="Project details">
+                <button type="button" class="detail-tab active" data-detail-target="specs" role="tab" aria-selected="true">Key Specifications</button>
+                <button type="button" class="detail-tab" data-detail-target="notes" role="tab" aria-selected="false">Design Notes</button>
+              </div>
+              <div class="specs-pane active" data-detail-panel="specs">
                 <h4 class="pane-heading">Key Specifications</h4>
                 <table class="spec-table">
                   <tbody>
@@ -227,7 +235,7 @@
                   </tbody>
                 </table>
               </div>
-              <div class="notes-pane">
+              <div class="notes-pane" data-detail-panel="notes">
                 <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
                 <ul class="notes-list">
                   <li><strong>Iterative prototyping:</strong> Progressed from heavy goBILDA Gecko wheels through surgical tubing and TPU 3D-printed ninja stars before CADing a hybrid ramp-and-tubing intake that balanced speed with jam resistance.</li>
@@ -271,7 +279,11 @@
             </div>
 
             <div class="project-details-band">
-              <div class="specs-pane">
+              <div class="details-tabs" data-detail-tabs role="tablist" aria-label="Project details">
+                <button type="button" class="detail-tab active" data-detail-target="specs" role="tab" aria-selected="true">Key Specifications</button>
+                <button type="button" class="detail-tab" data-detail-target="notes" role="tab" aria-selected="false">Design Notes</button>
+              </div>
+              <div class="specs-pane active" data-detail-panel="specs">
                 <h4 class="pane-heading">Key Specifications</h4>
                 <table class="spec-table">
                   <tbody>
@@ -294,7 +306,7 @@
                   </tbody>
                 </table>
               </div>
-              <div class="notes-pane">
+              <div class="notes-pane" data-detail-panel="notes">
                 <h4 class="pane-heading">Design &amp; Iteration Notes</h4>
                 <ul class="notes-list">
                   <li><strong>High-speed vertical reach:</strong> Balanced dual-motor spool torque with low-friction MiSUMi extrusions and custom printed pulley blocks to cycle cones quickly in autonomous and teleop.</li>

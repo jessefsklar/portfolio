@@ -375,14 +375,17 @@ button {
   color: #ffffff;
 }
 
-/* Redesigned Clean CAD Project Blocks */
+/* Compact Multi-Column CAD Project Cards */
 .projects-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 18px;
+  align-items: stretch;
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -394,76 +397,40 @@ button {
 }
 
 .project-header {
-  padding: 24px 28px 20px;
+  padding: 18px 20px 16px;
   border-bottom: 1px solid var(--border);
   background: var(--surface-2);
 }
 
-.project-meta-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 10px;
-}
-
-.project-id-group {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.project-num {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--accent-text);
-  background: var(--accent-soft);
-  border: 1px solid rgba(59, 130, 246, 0.28);
-  padding: 2px 8px;
-  border-radius: 3px;
-}
-
-.project-season {
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  color: var(--text-2);
-}
-
-.project-role {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-
 .project-title {
-  font-size: 1.42rem;
+  font-size: 1.15rem;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.28;
   margin: 0 0 8px;
   color: var(--text);
 }
 
 .project-summary {
-  font-size: 0.94rem;
+  font-size: 0.87rem;
+  line-height: 1.48;
   color: var(--text-2);
   margin: 0;
 }
 
-/* Media Gallery Row */
+/* Media Gallery */
 .project-media-band {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 220px;
+  grid-template-columns: 1fr;
   border-bottom: 1px solid var(--border);
   background: var(--bg);
 }
 
 .cad-stage-wrap {
-  padding: 20px 24px;
-  border-right: 1px solid var(--border);
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .cad-plate {
@@ -471,7 +438,7 @@ button {
   background: var(--cad-bg);
   border: 1px solid #cbd5e1;
   border-radius: 4px;
-  height: 410px;
+  height: 240px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -485,14 +452,14 @@ button {
   width: auto;
   height: auto;
   object-fit: contain;
-  padding: 16px;
+  padding: 12px;
 }
 
 .cad-plate-bar {
   position: absolute;
-  top: 10px;
-  left: 10px;
-  right: 10px;
+  top: 8px;
+  left: 8px;
+  right: 8px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -501,27 +468,27 @@ button {
 
 .cad-plate-tag {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.65rem;
   color: #1e293b;
   background: rgba(241, 245, 249, 0.94);
   border: 1px solid #cbd5e1;
-  padding: 3px 8px;
+  padding: 2px 7px;
   border-radius: 3px;
 }
 
 .cad-plate-controls {
   display: flex;
-  gap: 6px;
+  gap: 5px;
   pointer-events: auto;
 }
 
 .plate-btn {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   color: #0f172a;
   background: rgba(255, 255, 255, 0.96);
   border: 1px solid #94a3b8;
-  padding: 4px 9px;
+  padding: 3px 8px;
   border-radius: 3px;
   transition: background 0.12s ease, border-color 0.12s ease;
 }
@@ -532,40 +499,42 @@ button {
 }
 
 .stage-caption {
-  font-size: 0.83rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
   color: var(--text-2);
   margin: 0;
+  min-height: 2.8em;
 }
 
-/* Side View Rail */
+/* Compact Horizontal View Switcher */
 .view-rail {
-  padding: 16px;
+  padding: 11px 16px 13px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 7px;
   background: var(--surface);
 }
 
 .view-rail-label {
   font-family: var(--font-mono);
-  font-size: 0.69rem;
+  font-size: 0.66rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--text-muted);
-  margin-bottom: 2px;
 }
 
 .view-switcher {
   display: flex;
-  flex-direction: column;
-  gap: 6px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 5px;
 }
 
 .view-tab {
   text-align: left;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  padding: 9px 11px;
+  font-size: 0.69rem;
+  padding: 5px 8px;
   border-radius: 4px;
   background: var(--bg);
   border: 1px solid var(--border);
@@ -584,28 +553,56 @@ button {
   color: var(--accent-text);
 }
 
-/* Bottom 2-Column Engineering Breakdown */
+/* Compact Tabbed Engineering Breakdown */
 .project-details-band {
-  display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
-.specs-pane {
-  padding: 22px 26px;
-  border-right: 1px solid var(--border);
+.details-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
 }
 
+.detail-tab {
+  flex: 1;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 10px 12px;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.detail-tab:hover {
+  color: var(--text);
+}
+
+.detail-tab.active {
+  color: var(--accent-text);
+  border-bottom-color: var(--accent);
+  background: var(--surface);
+}
+
+.specs-pane,
 .notes-pane {
-  padding: 22px 28px;
+  display: none;
+  padding: 14px 18px 16px;
+}
+
+.specs-pane.active,
+.notes-pane.active {
+  display: block;
 }
 
 .pane-heading {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--accent-text);
-  margin: 0 0 14px;
+  display: none;
 }
 
 .spec-table {
@@ -624,29 +621,30 @@ button {
 .spec-table th {
   text-align: left;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.71rem;
   font-weight: 500;
   color: var(--text-muted);
-  padding: 9px 14px 9px 0;
+  padding: 7px 12px 7px 0;
   vertical-align: top;
   white-space: nowrap;
-  width: 112px;
+  width: 96px;
 }
 
 .spec-table td {
-  font-size: 0.86rem;
+  font-size: 0.82rem;
   color: var(--text);
-  padding: 9px 0;
-  line-height: 1.4;
+  padding: 7px 0;
+  line-height: 1.38;
 }
 
 .notes-list {
   margin: 0;
-  padding-left: 18px;
+  padding-left: 16px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  font-size: 0.89rem;
+  gap: 8px;
+  font-size: 0.83rem;
+  line-height: 1.45;
   color: var(--text-2);
 }
 
@@ -1005,6 +1003,20 @@ button {
 }
 
 /* Responsive */
+@media (max-width: 1040px) {
+  .projects-stack {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 16px;
+    padding-bottom: 10px;
+  }
+  .project-card {
+    flex: 0 0 min(86vw, 430px);
+    scroll-snap-align: start;
+  }
+}
+
 @media (max-width: 920px) {
   .hero-grid {
     grid-template-columns: 1fr;
@@ -1012,24 +1024,6 @@ button {
   }
   .portrait-frame {
     max-width: 280px;
-  }
-  .project-media-band {
-    grid-template-columns: 1fr;
-  }
-  .cad-stage-wrap {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
-  .view-switcher {
-    flex-direction: row;
-    flex-wrap: wrap;
-  }
-  .project-details-band {
-    grid-template-columns: 1fr;
-  }
-  .specs-pane {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
   }
   .exp-grid {
     grid-template-columns: 1fr;
@@ -1074,10 +1068,10 @@ button {
     display: flex;
   }
   .cad-plate {
-    height: 300px;
+    height: 220px;
   }
   .project-header {
-    padding: 18px 20px;
+    padding: 16px 18px;
   }
 }
 

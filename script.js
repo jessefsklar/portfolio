@@ -110,6 +110,25 @@
     });
   });
 
+  // Project details tabs (Key Specs / Design Notes)
+  document.querySelectorAll("[data-detail-tabs]").forEach((tabBar) => {
+    const band = tabBar.closest(".project-details-band");
+    if (!band) return;
+    tabBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".detail-tab");
+      if (!btn) return;
+      const target = btn.dataset.detailTarget;
+      tabBar.querySelectorAll(".detail-tab").forEach((t) => {
+        const active = t === btn;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", String(active));
+      });
+      band.querySelectorAll("[data-detail-panel]").forEach((panel) => {
+        panel.classList.toggle("active", panel.dataset.detailPanel === target);
+      });
+    });
+  });
+
   // Season filter tabs
   document.querySelectorAll(".filter-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
