@@ -153,8 +153,8 @@ button {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(240px, 310px);
-  gap: 48px;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  gap: clamp(32px, 5vw, 72px);
   align-items: center;
 }
 
@@ -248,13 +248,16 @@ button {
   border-radius: var(--radius);
   overflow: hidden;
   margin: 0;
+  width: 100%;
+  max-width: 380px;
+  justify-self: center;
 }
 
 .portrait-frame img {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 15%;
 }
 
 .portrait-caption {
@@ -379,13 +382,15 @@ button {
 .projects-stack {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-  gap: 18px;
+  column-gap: 18px;
+  row-gap: 0;
   align-items: stretch;
 }
 
 .project-card {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 4;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -397,6 +402,8 @@ button {
 }
 
 .project-header {
+  display: flex;
+  flex-direction: column;
   padding: 18px 20px 16px;
   border-bottom: 1px solid var(--border);
   background: var(--surface-2);
@@ -419,14 +426,12 @@ button {
 
 /* Media Gallery */
 .project-media-band {
-  display: grid;
-  grid-template-columns: 1fr;
-  border-bottom: 1px solid var(--border);
-  background: var(--bg);
+  display: contents;
 }
 
 .cad-stage-wrap {
   padding: 14px 16px;
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
   display: flex;
   flex-direction: column;
@@ -513,6 +518,7 @@ button {
   flex-direction: column;
   gap: 7px;
   background: var(--surface);
+  border-bottom: 1px solid var(--border);
 }
 
 .view-rail-label {
@@ -686,13 +692,14 @@ button {
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
   gap: 32px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .timeline {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  height: 100%;
 }
 
 .exp-card {
@@ -700,6 +707,10 @@ button {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px 22px;
+}
+
+.exp-card:last-child {
+  flex: 1;
 }
 
 .exp-card.featured {
@@ -748,6 +759,7 @@ button {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  height: 100%;
 }
 
 .side-card {
@@ -755,6 +767,10 @@ button {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px;
+}
+
+.side-card:last-child {
+  flex: 1;
 }
 
 .side-card h3 {
@@ -1012,8 +1028,16 @@ button {
     padding-bottom: 10px;
   }
   .project-card {
+    display: flex;
+    flex-direction: column;
+    grid-row: auto;
+    grid-template-rows: none;
     flex: 0 0 min(86vw, 430px);
     scroll-snap-align: start;
+  }
+  .project-media-band {
+    display: grid;
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1090,7 +1114,8 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 12px;
+  margin-top: auto;
+  padding-top: 12px;
 }
 .onshape-btn {
   display: inline-flex;
