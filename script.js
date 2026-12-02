@@ -86,7 +86,6 @@
     }
   ];
 
-  let activeFilter = "all";
   let modalProjectIndex = 0;
   let modalViewIndex = 0;
 
@@ -114,8 +113,7 @@
   }
 
   function getVisibleProjects() {
-    if (activeFilter === "all") return PROJECTS;
-    return PROJECTS.filter((p) => p.season === activeFilter);
+    return PROJECTS;
   }
 
   function renderModalMedia() {
@@ -297,18 +295,6 @@
     if (e.key === "Escape") closeProjectModal();
     if (e.key === "ArrowLeft") document.getElementById("modalPrevView").click();
     if (e.key === "ArrowRight") document.getElementById("modalNextView").click();
-  });
-
-  // Season filter tabs
-  document.querySelectorAll(".filter-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      activeFilter = btn.dataset.filter;
-      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.toggle("active", b === btn));
-      document.querySelectorAll(".project-tile").forEach((tile) => {
-        const show = activeFilter === "all" || tile.dataset.season === activeFilter;
-        tile.classList.toggle("hidden", !show);
-      });
-    });
   });
 
   // Copy email buttons

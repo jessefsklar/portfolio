@@ -117,24 +117,24 @@ button {
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
   color: var(--text) !important;
-  background: var(--surface);
+  background: transparent;
   transition: border-color 0.15s ease, background 0.15s ease;
 }
 
 .nav-resume-btn:hover {
   border-color: var(--accent);
-  background: var(--accent-soft);
+  background: rgba(59, 130, 246, 0.1);
 }
 
 .menu-toggle {
   display: none;
-  background: var(--surface);
+  background: transparent;
   border: 1px solid var(--border-strong);
   color: var(--text);
   border-radius: var(--radius);
   padding: 6px 10px;
-  font-family: var(--font-mono);
   font-size: 0.78rem;
+  font-weight: 600;
 }
 
 /* Hero */
@@ -225,14 +225,14 @@ button {
 }
 
 .btn-secondary {
-  background: var(--surface);
+  background: transparent;
   border-color: var(--border-strong);
   color: var(--text);
 }
 
 .btn-secondary:hover {
   border-color: var(--accent);
-  background: var(--surface-2);
+  background: rgba(59, 130, 246, 0.08);
 }
 
 .portrait-frame {
@@ -340,34 +340,32 @@ button {
   margin: 6px 0 0;
 }
 
-/* Filter Tabs */
-.filter-group {
-  display: inline-flex;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--surface);
-  padding: 3px;
-  gap: 3px;
+/* Projects Group Subheader */
+#projects .section-header {
+  margin-bottom: 24px;
 }
 
-.filter-btn {
-  background: transparent;
-  border: none;
+.projects-group-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.projects-group-head::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.projects-group-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--text-2);
-  font-size: 0.78rem;
-  font-weight: 600;
-  padding: 7px 13px;
-  border-radius: 4px;
-  transition: background 0.15s ease, color 0.15s ease;
-}
-
-.filter-btn:hover {
-  color: var(--text);
-}
-
-.filter-btn.active {
-  background: var(--accent);
-  color: #ffffff;
+  margin: 0;
 }
 
 /* Projects Grid & Compact Interactive Tiles */
@@ -538,8 +536,8 @@ button {
   font-weight: 500;
   padding: 6px 11px;
   border-radius: 4px;
-  background: var(--bg);
-  border: 1px solid var(--border);
+  background: transparent;
+  border: 1px solid var(--border-strong);
   color: var(--text-2);
   transition: all 0.15s ease;
 }
@@ -956,7 +954,7 @@ button {
   font-weight: 600;
   padding: 6px 11px;
   border-radius: 4px;
-  background: var(--bg);
+  background: transparent;
   border: 1px solid var(--border-strong);
   color: var(--text-2);
   transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
@@ -1179,8 +1177,8 @@ button {
   font-weight: 600;
   padding: 6px 11px;
   border-radius: 4px;
-  background: var(--accent-soft);
-  border: 1px solid rgba(59, 130, 246, 0.35);
+  background: transparent;
+  border: 1px solid rgba(59, 130, 246, 0.5);
   color: var(--accent-text);
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
@@ -1190,11 +1188,12 @@ button {
   color: #ffffff;
 }
 .onshape-btn.secondary {
-  background: var(--bg);
+  background: transparent;
   border-color: var(--border-strong);
   color: var(--text-2);
 }
 .onshape-btn.secondary:hover {
   border-color: var(--accent);
   color: var(--text);
+  background: rgba(59, 130, 246, 0.08);
 }
