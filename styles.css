@@ -53,6 +53,12 @@ button {
   cursor: pointer;
 }
 
+sup {
+  font-size: 0.6em;
+  line-height: 0;
+  vertical-align: super;
+}
+
 .mono {
   font-family: var(--font-sans);
 }
@@ -145,40 +151,43 @@ button {
 
 /* Hero */
 .hero {
-  padding: 72px 0 64px;
+  min-height: calc(100svh - 62px);
+  display: flex;
+  align-items: center;
+  padding: 48px 0;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
   gap: clamp(32px, 5vw, 72px);
   align-items: center;
 }
 
 .hero h1 {
-  font-size: clamp(3rem, 6vw, 4.6rem);
+  font-size: clamp(3.6rem, 7.2vw, 6rem);
   font-weight: 700;
-  line-height: 0.98;
+  line-height: 0.95;
   text-transform: uppercase;
-  letter-spacing: -0.01em;
-  margin: 0 0 20px;
+  letter-spacing: -0.015em;
+  margin: 0 0 22px;
   color: var(--text);
 }
 
 .hero-lead {
-  font-size: 1.08rem;
+  font-size: clamp(1.06rem, 1.25vw, 1.2rem);
   font-weight: 500;
   line-height: 1.55;
   color: var(--text);
-  margin: 0 0 14px;
-  max-width: 60ch;
+  margin: 0 0 18px;
+  max-width: 56ch;
 }
 
 .hero-status {
-  font-size: 0.96rem;
+  font-size: clamp(0.98rem, 1.1vw, 1.06rem);
   font-weight: 600;
   color: var(--accent-text);
-  margin: 0 0 22px;
+  margin: 0 0 28px;
 }
 
 .hero-actions {
@@ -232,8 +241,8 @@ button {
   overflow: hidden;
   margin: 0;
   width: 100%;
-  max-width: 360px;
-  justify-self: center;
+  max-width: 440px;
+  justify-self: end;
 }
 
 .portrait-frame img {
@@ -1320,7 +1329,8 @@ button {
 /* Responsive */
 @media (max-width: 920px) {
   .hero {
-    padding: 52px 0 44px;
+    min-height: calc(100svh - 62px);
+    padding: 36px 0;
   }
   .hero-grid {
     grid-template-columns: 1fr;
@@ -1339,6 +1349,7 @@ button {
   }
   .portrait-frame {
     max-width: 280px;
+    justify-self: center;
   }
   .section-header {
     justify-content: center;
