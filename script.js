@@ -159,6 +159,12 @@
     });
   }
 
+  function resetModalScroll() {
+    const scrollBox = modal.querySelector(".modal-scroll");
+    if (scrollBox) scrollBox.scrollTop = 0;
+    modal.scrollTop = 0;
+  }
+
   function renderModalProject() {
     const visible = getVisibleProjects();
     const project = visible[modalProjectIndex];
@@ -216,10 +222,9 @@
       modalNotes.appendChild(li);
     });
 
-    const scrollBox = modal.querySelector(".modal-scroll");
-    if (scrollBox) scrollBox.scrollTop = 0;
-
     renderModalMedia();
+    resetModalScroll();
+    requestAnimationFrame(resetModalScroll);
   }
 
   function openProjectModal(projectId) {
@@ -227,12 +232,13 @@
     const foundIndex = visible.findIndex((p) => p.id === projectId);
     modalProjectIndex = foundIndex >= 0 ? foundIndex : 0;
     modalViewIndex = 0;
-    renderModalProject();
     modal.classList.add("open");
     document.body.style.overflow = "hidden";
+    renderModalProject();
   }
 
   function closeProjectModal() {
+    resetModalScroll();
     modal.classList.remove("open");
     document.body.style.overflow = "";
     const media = modalStage.querySelector("img, video");

@@ -85,7 +85,7 @@ button {
 }
 
 .brand-name {
-  font-size: 1rem;
+  font-size: 1.18rem;
   font-weight: 800;
   letter-spacing: 0.03em;
   text-transform: uppercase;
@@ -139,7 +139,7 @@ button {
 
 /* Hero */
 .hero {
-  padding: 56px 0 36px;
+  padding: 80px 0 72px;
 }
 
 .hero-grid {
@@ -150,25 +150,25 @@ button {
 }
 
 .hero h1 {
-  font-size: clamp(2.75rem, 5.5vw, 4.25rem);
+  font-size: clamp(3.4rem, 7vw, 5.5rem);
   font-weight: 800;
-  line-height: 1.08;
+  line-height: 0.98;
   letter-spacing: -0.03em;
-  margin: 0 0 18px;
+  margin: 0 0 22px;
   color: var(--text);
 }
 
 .hero-lead {
-  font-size: 1.12rem;
-  font-weight: 500;
-  line-height: 1.55;
-  color: var(--text-2);
+  font-size: 1.14rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--text);
   margin: 0 0 14px;
 }
 
 .hero-status {
-  font-size: 0.92rem;
-  font-weight: 500;
+  font-size: 1.04rem;
+  font-weight: 700;
   color: var(--accent-text);
   margin: 0;
 }
@@ -233,7 +233,9 @@ button {
 
 /* About / Highlights Strip */
 .metrics-strip {
-  padding: 20px 0 40px;
+  padding: 32px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .metrics-grid {
@@ -652,16 +654,13 @@ button {
 .exp-org {
   font-size: 0.88rem;
   color: var(--text-2);
-  margin: 0 0 12px;
+  margin: 0 0 8px;
 }
 
-.exp-bullets {
+.exp-summary {
   margin: 0;
-  padding-left: 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
   font-size: 0.88rem;
+  line-height: 1.5;
   color: var(--text-2);
 }
 
@@ -782,16 +781,12 @@ button {
 
 .skill-tag {
   font-size: 0.82rem;
-  color: var(--text);
+  font-weight: 500;
+  color: #ffffff;
   background: var(--bg);
   border: 1px solid var(--border-strong);
   padding: 5px 10px;
   border-radius: 4px;
-}
-
-.skill-tag.subtle {
-  color: var(--text-2);
-  border-color: var(--border);
 }
 
 /* Contact / Footer */
@@ -826,14 +821,20 @@ button {
 .footer-meta {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 8px 20px;
   padding-top: 24px;
   margin-top: 28px;
   border-top: 1px solid var(--border);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 500;
   color: var(--text-muted);
+}
+
+.footer-meta a:hover {
+  color: var(--text);
 }
 
 /* Expanded Project Modal */
@@ -938,6 +939,8 @@ button {
 }
 
 .modal-scroll {
+  flex: 1;
+  min-height: 0;
   overflow-y: auto;
   padding: 24px 28px 28px;
   display: flex;
