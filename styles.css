@@ -920,22 +920,41 @@ sup {
 /* Skills Matrix */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0;
 }
 
 .skill-col {
+  grid-column: span 2;
   background: transparent;
   border: none;
   border-right: 1px solid var(--border);
-  padding: 4px 28px;
+  border-bottom: 1px solid var(--border);
+  padding: 0 28px 24px;
 }
 
-.skill-col:first-child {
+.skill-col:nth-child(1) {
   padding-left: 0;
 }
 
-.skill-col:last-child {
+.skill-col:nth-child(3) {
+  border-right: none;
+  padding-right: 0;
+}
+
+.skill-col:nth-child(4),
+.skill-col:nth-child(5) {
+  grid-column: span 3;
+  border-bottom: none;
+  padding-top: 24px;
+  padding-bottom: 0;
+}
+
+.skill-col:nth-child(4) {
+  padding-left: 0;
+}
+
+.skill-col:nth-child(5) {
   border-right: none;
   padding-right: 0;
 }
@@ -946,7 +965,7 @@ sup {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent-text);
-  margin: 0 0 12px;
+  margin: 0 0 10px;
 }
 
 .tag-list {
@@ -960,11 +979,11 @@ sup {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 500;
   color: var(--text);
   border-bottom: 1px solid rgba(34, 44, 58, 0.75);
-  padding: 9px 0;
+  padding: 7px 0;
 }
 
 .skill-item:first-child {
@@ -1466,10 +1485,13 @@ sup {
   .skills-grid {
     grid-template-columns: 1fr;
   }
-  .skill-col {
+  .skill-col,
+  .skill-col:nth-child(4),
+  .skill-col:nth-child(5) {
+    grid-column: span 1;
     border-right: none;
     border-bottom: 1px solid var(--border);
-    padding: 22px 0;
+    padding: 20px 0;
   }
   .skill-col:first-child {
     padding-top: 0;
