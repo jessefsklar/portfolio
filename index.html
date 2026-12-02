@@ -366,11 +366,7 @@
           <span class="modal-season mono" id="modalSeason"></span>
           <span class="modal-counter mono" id="modalCounter"></span>
         </div>
-        <div class="modal-topbar-actions">
-          <button type="button" class="modal-nav-btn mono" id="modalPrevProject">&larr; Prev Project</button>
-          <button type="button" class="modal-nav-btn mono" id="modalNextProject">Next Project &rarr;</button>
-          <button type="button" class="modal-close-btn mono" id="modalClose">Close (Esc)</button>
-        </div>
+        <button type="button" class="modal-close-btn" id="modalClose" aria-label="Close modal" title="Close (Esc)">&times;</button>
       </div>
 
       <div class="modal-scroll">
@@ -388,14 +384,26 @@
                 <button type="button" class="plate-btn mono" id="modalToggleVideo">Pause</button>
               </div>
             </div>
-            <button type="button" class="stage-arrow stage-arrow-prev" id="modalPrevView" aria-label="Previous view">&lsaquo;</button>
-            <button type="button" class="stage-arrow stage-arrow-next" id="modalNextView" aria-label="Next view">&rsaquo;</button>
+            <button type="button" class="stage-arrow stage-arrow-prev" id="modalPrevView" aria-label="Previous view">
+              <svg width="20" height="48" viewBox="0 0 20 48" fill="none" aria-hidden="true">
+                <polyline points="15,4 4,24 15,44" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+              </svg>
+            </button>
+            <button type="button" class="stage-arrow stage-arrow-next" id="modalNextView" aria-label="Next view">
+              <svg width="20" height="48" viewBox="0 0 20 48" fill="none" aria-hidden="true">
+                <polyline points="5,4 16,24 5,44" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+              </svg>
+            </button>
           </div>
           <div class="modal-caption-bar">
             <span class="modal-view-name mono" id="modalViewName"></span>
             <span class="modal-caption" id="modalCaption"></span>
           </div>
           <div class="modal-view-tabs" id="modalViewTabs"></div>
+          <div class="modal-project-nav">
+            <button type="button" class="modal-nav-btn mono" id="modalPrevProject">&larr; Prev Project</button>
+            <button type="button" class="modal-nav-btn mono" id="modalNextProject">Next Project &rarr;</button>
+          </div>
         </div>
 
         <div class="modal-details-grid">

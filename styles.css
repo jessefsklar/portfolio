@@ -1135,33 +1135,47 @@ sup {
   padding-left: 12px;
 }
 
-.modal-topbar-actions {
+.modal-close-btn {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1;
+  padding: 2px 6px;
+  border-radius: 0;
+  background: transparent;
+  border: none;
+  color: var(--text-2);
+  transition: color 0.15s ease;
+}
+
+.modal-close-btn:hover {
+  color: var(--text);
+}
+
+.modal-project-nav {
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 10px;
+  margin-top: 2px;
+  border-top: 1px solid var(--border);
 }
 
-.modal-nav-btn,
-.modal-close-btn {
-  font-size: 0.74rem;
+.modal-nav-btn {
+  font-size: 0.78rem;
   font-weight: 500;
-  padding: 6px 11px;
-  border-radius: var(--radius);
+  padding: 0;
+  border-radius: 0;
   background: transparent;
-  border: 1px solid var(--border-strong);
+  border: none;
   color: var(--text-2);
-  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+  transition: color 0.15s ease;
 }
 
-.modal-nav-btn:hover,
-.modal-close-btn:hover {
-  border-color: var(--accent);
-  color: var(--text);
-  background: var(--accent-soft);
-}
-
-.modal-close-btn {
-  color: var(--text);
+.modal-nav-btn:hover {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .modal-scroll {
@@ -1238,42 +1252,41 @@ sup {
   top: 50%;
   transform: translateY(-50%);
   z-index: 3;
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 84px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   padding: 0;
-  font-size: 1.35rem;
-  line-height: 1;
-  color: #0f172a;
-  background: rgba(203, 213, 225, 0.88);
+  color: #64748b;
+  background: transparent;
   border: none;
-  border-radius: var(--radius);
-  transition: background 0.15s ease, color 0.15s ease;
+  border-radius: 0;
+  transition: color 0.15s ease;
 }
 
 .stage-arrow:hover {
-  background: #94a3b8;
-  color: #020617;
+  background: transparent;
+  color: #0f172a;
 }
 
 .stage-arrow-prev {
-  left: 10px;
+  left: 6px;
 }
 
 .stage-arrow-next {
-  right: 10px;
+  right: 6px;
 }
 
 .modal-stage.photo-mode .stage-arrow {
-  background: rgba(15, 23, 42, 0.72);
-  color: var(--text);
+  background: transparent;
+  color: rgba(241, 245, 249, 0.8);
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.75));
 }
 
 .modal-stage.photo-mode .stage-arrow:hover {
-  background: rgba(15, 23, 42, 0.92);
-  color: var(--accent-text);
+  background: transparent;
+  color: var(--accent-hover);
 }
 
 .modal-stage img,
